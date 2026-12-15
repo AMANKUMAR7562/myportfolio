@@ -166,6 +166,34 @@ app.get('/nexus', (req, res) => {
   res.sendFile(path.join(__dirname, 'nexus.html'));
 });
 
+/**
+ * Dedicated Services Page Route
+ */
+app.get('/services', (req, res) => {
+  res.sendFile(path.join(__dirname, 'services.html'));
+});
+
+/**
+ * Dedicated About Me Page Route
+ */
+app.get('/about', (req, res) => {
+  res.sendFile(path.join(__dirname, 'about.html'));
+});
+
+/**
+ * Dedicated Projects Page Route
+ */
+app.get('/projects', (req, res) => {
+  res.sendFile(path.join(__dirname, 'projects.html'));
+});
+
+/**
+ * Dedicated Contact Page Route
+ */
+app.get('/contact', (req, res) => {
+  res.sendFile(path.join(__dirname, 'contact.html'));
+});
+
 // Fallback to index.html for SPA-style routing
 app.get('*', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));

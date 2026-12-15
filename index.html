@@ -4,636 +4,137 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0F0F0F" />
+  <meta name="theme-color" content="#5A1311" />
 
-  <!-- Primary SEO Meta Tags -->
-  <title>Aman Kumar — UI/UX &amp; Product Designer | Portavia Framer Portfolio</title>
-  <meta name="title" content="Aman Kumar — UI/UX &amp; Product Designer" />
+  <title>Aman Kumar — Creative Strategist &amp; Product Designer</title>
+  <meta name="title" content="Aman Kumar — Creative Strategist &amp; Product Designer" />
   <meta name="description"
-    content="Aman Kumar — UI/UX, Product &amp; Brand Designer. Crafted in Portavia Framer design architecture: intuitive digital experiences, scalable design systems, and quiet visual intelligence." />
+    content="Aman Kumar — UI/UX, Product &amp; Brand Designer crafting intuitive digital experiences, scalable design systems, and thoughtful visual identities." />
   <meta name="author" content="Aman Kumar" />
-  <meta name="keywords"
-    content="Aman Kumar, Portavia, Framer Template, UI/UX Designer, Product Designer, Brand Designer, Design Systems, Figma, Portfolio" />
 
-  <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://amankumar.design/" />
-  <meta property="og:title" content="Aman Kumar — UI/UX &amp; Product Designer" />
+  <meta property="og:title" content="Aman Kumar — Creative Strategist &amp; Product Designer" />
   <meta property="og:description"
-    content="UI/UX, Product &amp; Brand Designer. Translating complex problems into liquid-smooth interfaces and enduring visual systems." />
+    content="UI/UX, Product &amp; Brand Designer turning complex workflows into clear, human-centered digital products." />
   <meta property="og:image" content="assets/images/aman.png" />
 
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:title" content="Aman Kumar — UI/UX &amp; Product Designer" />
-  <meta property="twitter:description"
-    content="UI/UX, Product &amp; Brand Designer crafting human-centered digital interfaces." />
-  <meta property="twitter:image" content="assets/images/aman.png" />
-
-  <!-- Favicon -->
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23D0FF71'>✦</text></svg>" />
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23A9271F'>✦</text></svg>" />
 
-  <!-- Typography & Fonts — Portavia Standard: Antonio & Inter -->
+  <!-- Editorial Typography: Anton, Yellowtail (Script), Poppins -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&family=Yellowtail&display=swap"
     rel="stylesheet" />
 
-  <!-- Cache Invalidation -->
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
-
-  <script>
-    (function () {
-      try {
-        if (localStorage.getItem('aman-portfolio-theme') === 'acid') {
-          localStorage.setItem('aman-portfolio-theme', 'cream');
-        }
-      } catch (e) { }
-    })();
-  </script>
-
-  <link rel="stylesheet" href="css/style.css?v=23.0" />
-
-  <style>
-    .hud,
-    .hud-cluster {
-      will-change: transform;
-    }
-  </style>
+  <link rel="stylesheet" href="css/editorial.css?v=1.0" />
 </head>
 
-<body class="lock">
+<body>
 
-  <!-- Preloader -->
-  <div id="loader" aria-hidden="true">
-    <div class="ld-brand">
-      <span>AMAN KUMAR ✦ PORTAVIA © 2026</span>
-      <span>NEW DELHI, IN</span>
-    </div>
-    <div class="ld-center">
-      <div class="ld-word-wrap"><span class="ld-word" id="ldWord">quiet intelligence</span></div>
-      <div class="ld-tag">distilling complex problems into pure systems</div>
-    </div>
-    <div class="ld-bottom">
-      <div class="ld-brand">PORTAVIA ARCHITECTURE · SYSTEMS · EXPERIENCES</div>
-      <div class="ld-count"><span id="ldNum">0</span><sup>%</sup></div>
-    </div>
-    <div class="ld-bar-wrap">
-      <div class="ld-bar" id="ldBar"></div>
-    </div>
-  </div>
+  <!-- Floating Pill Navigation -->
+  <header class="ed-nav-wrap">
+    <nav class="ed-nav" aria-label="Main Navigation">
+      <a class="ed-logo" href="#hero">Aman.</a>
 
-  <!-- Interactive Kinetic Studio Canvas -->
-  <canvas id="canvas-bg" aria-hidden="true"></canvas>
-  <div class="readab" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div id="bar" aria-hidden="true"></div>
+      <ul class="ed-nav-links">
+        <li><a href="#hero" class="on">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
 
-  <!-- Custom CAD Reticle Cursor -->
-  <div class="cur-dot" id="curDot" aria-hidden="true"></div>
-  <div class="cur-ring" id="curRing" aria-hidden="true"><span>VIEW</span></div>
-
-  <!-- Portavia Fixed Navigation Bar -->
-  <nav id="nav">
-    <a class="n-logo" href="#hero" aria-label="Aman Kumar Home">
-      <div class="logo-mark">
-        <svg class="logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 3" opacity="0.6" />
-          <path class="logo-spark" d="M12 4L13.5 10.5L20 12L13.5 13.5L12 20L10.5 13.5L4 12L10.5 10.5L12 4Z"
-            fill="var(--acc)" />
-        </svg>
+      <div class="ed-nav-actions">
+        <a class="ed-nav-cta" href="#contact">Let's talk</a>
+        <button class="ed-burger" id="burger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <div class="logo-text">
-        <span class="logo-name">AMAN KUMAR</span>
-        <span class="logo-sub">PRODUCT DESIGNER</span>
-      </div>
-    </a>
+    </nav>
+  </header>
 
-    <ul class="n-links">
-      <li><a href="#hero" class="on">Home</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#work">Projects</a></li>
-      <li><a href="#testimonials">Testimonials</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#experience">Journey</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-
-    <div class="n-right">
-      <!-- Live Status Pill -->
-      <div class="h-available" style="margin: 0; padding: 6px 14px; font-size: 0.72rem;">
-        <span class="live-dot"></span>
-        <span>Available for work</span>
-      </div>
-
-      <!-- Theme / Mood Selector -->
-      <div class="theme-switch-pill" role="radiogroup" aria-label="Theme Mood Switcher">
-        <button class="theme-opt-btn active" data-theme-set="cream" aria-label="Studio Cream Theme"><span class="t-icon">☼</span><span class="t-lbl">Studio</span></button>
-        <button class="theme-opt-btn" data-theme-set="obsidian" aria-label="Obsidian Dark Theme"><span class="t-icon">☾</span><span class="t-lbl">Dark</span></button>
-        <button class="theme-opt-btn" data-theme-set="spectrum" aria-label="Spectrum Rainbow Mode"><span class="t-icon">🌈</span><span class="t-lbl">Spectrum</span></button>
-      </div>
-
-      <a class="n-cta" href="assets/docs/Aman_Kumar_Resume.pdf" target="_blank" download="Aman_Kumar_Resume.pdf">
-        <span>Resume</span>
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
-        </svg>
-      </a>
-
-      <button class="burger" id="burger" aria-label="Toggle Navigation Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Mobile Drawer Menu -->
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <a href="#hero">Home <small>01</small></a>
-    <a href="#services">Services <small>02</small></a>
-    <a href="#about">About <small>03</small></a>
-    <a href="#work">Projects <small>04</small></a>
-    <a href="#testimonials">Testimonials <small>05</small></a>
-    <a href="#faq">FAQ <small>06</small></a>
-    <a href="#experience">Journey <small>07</small></a>
-    <a href="#contact">Contact <small>08</small></a>
-    <a href="inquiries.html" class="mobile-menu-cta">View Resume ↗</a>
-  </div>
-
-  <!-- HUD Telemetry Display -->
-  <div class="hud" aria-hidden="true"><b id="hudIdx">01</b><span id="hudName">Intro</span></div>
-  <div class="hud-cluster" aria-hidden="true">
-    <span class="hud-coords" id="hudCoords">X: 000 Y: 000</span>
-    <span class="hud-divider">✦</span>
-    <span class="hud-pct">SCROLL — <span id="hudPct">0%</span></span>
+  <!-- Mobile Navigation Drawer -->
+  <div class="ed-mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#hero">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About me</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="assets/docs/Aman_Kumar_Resume.pdf" target="_blank" download="Aman_Kumar_Resume.pdf">Resume ↗</a>
   </div>
 
   <main>
 
     <!-- ============================================================
-         01. PORTAVIA HERO SECTION
+         01. HERO SECTION ("Creative PORTFOLIO")
          ============================================================ -->
-    <section class="portavia-hero hero" id="hero">
-      <div class="hero-grid-overlay" aria-hidden="true"></div>
-
-      <div class="hero-status-pill rv" style="--d:100ms">
-        <span class="status-dot"></span>
-        <span>✦ Available for Worldwide Remote &amp; Full-Time Roles</span>
-      </div>
-
-      <!-- Staggered Editorial Hero Stage with Floating App Icons -->
-      <div class="hero-stagger-stage rv" style="--d:200ms" aria-label="Product Designer &amp; Creative Stack">
-        
-        <!-- Left Wing: Top PRODUCT (Red Box), Bottom Floating Design Icons (Green Circle) -->
-        <div class="hero-wing hero-wing-left">
-          <div class="hero-word-box hero-word-product">
-            <span class="hero-word">PRODUCT</span>
-          </div>
-
-          <!-- Bottom Left: Floating Design Tool Orbs (Hovering & Drifting) -->
-          <div class="hero-floating-zone zone-left" aria-label="Creative Tool Icons">
-            <!-- Figma -->
-            <div class="floating-orb orb-figma" title="Figma">
-              <svg viewBox="0 0 38 57" class="orb-svg" aria-hidden="true">
-                <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1ABCFE"/>
-                <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#0ACF83"/>
-                <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#FF7262"/>
-                <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#F24E1E"/>
-                <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF"/>
-              </svg>
-              <span class="orb-tooltip">Figma</span>
-            </div>
-
-            <!-- Sketch -->
-            <div class="floating-orb orb-sketch" title="Sketch">
-              <svg viewBox="0 0 24 24" class="orb-svg" aria-hidden="true">
-                <polygon points="5.5,3 18.5,3 23.5,9 12,22 0.5,9" fill="#EA6C00"/>
-                <polygon points="5.5,3 18.5,3 15.5,9 8.5,9" fill="#FDB300"/>
-                <polygon points="18.5,3 23.5,9 15.5,9" fill="#FD8E00"/>
-                <polygon points="5.5,3 0.5,9 8.5,9" fill="#FD8E00"/>
-                <polygon points="8.5,9 15.5,9 12,22" fill="#FDB300"/>
-                <polygon points="0.5,9 8.5,9 12,22" fill="#EA6C00"/>
-                <polygon points="23.5,9 15.5,9 12,22" fill="#D35400"/>
-              </svg>
-              <span class="orb-tooltip">Sketch</span>
-            </div>
-
-            <!-- Adobe XD -->
-            <div class="floating-orb orb-xd" title="Adobe XD">
-              <svg viewBox="0 0 240 234" class="orb-svg" aria-hidden="true">
-                <path d="M42.5 0h155C221 0 240 19 240 42.5v149c0 23.5-19 42.5-42.5 42.5h-155C19 234 0 215 0 191.5v-149C0 19 19 0 42.5 0z" fill="#470137"/>
-                <path d="M126.2 61.5L96.2 111l32 52.5c.2.4.3.8.2 1.2-.1.4-.5.1-1.1.2h-22.9c-1.6 0-2.7-.1-3.4-1.1-2.1-4.2-4.3-8.3-6.4-12.5-2.1-4.1-4.4-8.3-6.8-12.6-2.4-4.3-4.8-8.6-7.2-13h-.2c-2.1 4.3-4.4 8.6-6.7 12.9-2.3 4.3-4.6 8.6-6.8 12.8-2.3 4.2-4.6 8.5-6.9 12.6-.4 1-1.2 1.1-2.3 1.1H35.7c-.4 0-.7.2-.7-.3-.1-.4 0-.8.2-1.1l31.1-51L36 61.4c-.3-.4-.4-.8-.2-1 .2-.3.6-.4 1-.4h22.7c.5 0 1 .1 1.4.2.4.2.7.5 1 .9 1.9 4.3 4.1 8.6 6.4 12.9 2.4 4.3 4.7 8.5 7.2 12.7 2.4 4.2 4.6 8.4 6.7 12.7h.2c2.1-4.4 4.3-8.7 6.5-12.9 2.2-4.2 4.5-8.4 6.8-12.6 2.3-4.2 4.5-8.5 6.7-12.6.1-.4.3-.8.6-1 .4-.2.8-.3 1.3-.2h21.1c.5-.1 1 .2 1.1.7.2.4 0 .8-.2 1z" fill="#FF61F6"/>
-                <path d="M172.4 167c-7.4.1-14.8-1.4-21.5-4.5-6.3-2.9-11.5-7.7-15.1-13.6-3.7-6.1-5.5-13.7-5.5-22.8-.1-7.4 1.8-14.7 5.5-21.1 3.8-6.5 9.3-11.9 15.9-15.5 7-3.9 15.4-5.8 25.3-5.8.5 0 1.2 0 2.1.1.9.1 1.9.1 3.1.2V52.4c0-.7.3-1.1 1-1.1h20.3c.5-.1.9.3 1 .7v95.4c0 1.8.1 3.8.2 6 .2 2.1.3 4.1.4 5.8 0 .7-.3 1.3-1 1.6-5.2 2.2-10.7 3.8-16.3 4.8-5.2 1-10.3 1.5-15.5 1.5zm9.8-20v-44c-.9-.2-1.8-.4-2.7-.5-1.1-.1-2.2-.2-3.3-.2-3.9 0-7.8.8-11.3 2.6-3.4 1.7-6.3 4.2-8.5 7.4-2.2 3.2-3.3 7.5-3.3 12.7-.1 3.5.5 7 1.7 10.3 1 2.7 2.5 5.1 4.5 7.1 1.9 1.8 4.2 3.2 6.8 4 2.7.9 5.5 1.3 8.3 1.3 1.5 0 2.9-.1 4.2-.2 1.3.1 2.4-.1 3.6-.5z" fill="#FF61F6"/>
-              </svg>
-              <span class="orb-tooltip">Adobe XD</span>
-            </div>
-
-            <!-- Adobe Photoshop -->
-            <div class="floating-orb orb-ps" title="Adobe Photoshop">
-              <svg viewBox="0 0 32 32" class="orb-svg" aria-hidden="true">
-                <rect width="32" height="32" rx="7" fill="#001E36"/>
-                <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.25" fill="none" stroke="#31A8FF" stroke-width="1.5"/>
-                <path d="M8 9h5.2c3 0 4.8 1.6 4.8 4.2s-1.8 4.2-4.8 4.2H11v4.6H8V9zm3 5.8h2c1.3 0 2-.6 2-1.7 0-1-.7-1.6-2-1.6H11v3.3z" fill="#31A8FF"/>
-                <path d="M18.8 19c.7.6 1.8 1 2.8 1 1.2 0 1.8-.5 1.8-1.2 0-.8-.7-1.1-2.1-1.6-2-.7-3.2-1.6-3.2-3.4 0-2 1.6-3.4 4-3.4 1.3 0 2.5.4 3.2.9l-.8 2.2c-.6-.4-1.5-.8-2.4-.8-1.1 0-1.6.5-1.6 1.1 0 .7.6 1 2 1.5 2.1.8 3.3 1.7 3.3 3.6 0 2.2-1.7 3.5-4.3 3.5-1.5 0-3-.5-3.8-1.1L18.8 19z" fill="#31A8FF"/>
-              </svg>
-              <span class="orb-tooltip">Photoshop</span>
-            </div>
-
-            <!-- Adobe Illustrator -->
-            <div class="floating-orb orb-ai" title="Adobe Illustrator">
-              <svg viewBox="0 0 32 32" class="orb-svg" aria-hidden="true">
-                <rect width="32" height="32" rx="7" fill="#330000"/>
-                <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.25" fill="none" stroke="#FF9A00" stroke-width="1.5"/>
-                <path d="M7.5 22l4.8-13h2.8l4.9 13h-3.1l-1-3h-4.6l-1 3H7.5zm5.1-5.4h3.3L14.3 11l-1.7 5.6z" fill="#FF9A00"/>
-                <path d="M21.8 9.2c0-.9.7-1.6 1.6-1.6s1.6.7 1.6 1.6c0 .9-.7 1.6-1.6 1.6s-1.6-.7-1.6-1.6zm.2 3.6h2.8V22H22V12.8z" fill="#FF9A00"/>
-              </svg>
-              <span class="orb-tooltip">Illustrator</span>
-            </div>
-
-            <!-- Adobe InDesign -->
-            <div class="floating-orb orb-id" title="Adobe InDesign">
-              <svg viewBox="0 0 240 234" class="orb-svg" aria-hidden="true">
-                <path d="M42.5 0h155C221 0 240 19 240 42.5v149c0 23.5-19 42.5-42.5 42.5h-155C19 234 0 215 0 191.5v-149C0 19 19 0 42.5 0z" fill="#49021F"/>
-                <path d="M87.2 61.2v103c0 1.1-.5 1.6-1.4 1.6H66.2c-.9 0-1.3-.5-1.3-1.6v-103c0-.9.5-1.3 1.4-1.3h19.5c.6-.1 1.2.3 1.3 1 .1.1.1.2.1.3z" fill="#FF3366"/>
-                <path d="M145 167c-7.4.1-14.8-1.4-21.5-4.5-6.3-2.9-11.5-7.7-15.1-13.6-3.7-6.1-5.5-13.7-5.5-22.8-.1-7.4 1.8-14.7 5.5-21.1 3.8-6.5 9.3-11.9 15.9-15.5 7-3.9 15.4-5.8 25.3-5.8.5 0 1.2 0 2.1.1s1.9.1 3.1.2V52.4c0-.7.3-1.1 1-1.1h20.3c.5-.1.9.3 1 .7v95.4c0 1.8.1 3.8.2 6 .2 2.1.3 4.1.4 5.8 0 .7-.3 1.3-1 1.6-5.2 2.2-10.7 3.8-16.3 4.8-5 .9-10.2 1.4-15.4 1.4zm9.8-20v-44c-.9-.2-1.8-.4-2.7-.5-1.1-.1-2.2-.2-3.3-.2-3.9 0-7.8.8-11.3 2.6-3.4 1.7-6.3 4.2-8.5 7.4s-3.3 7.5-3.3 12.7c-.1 3.5.5 7 1.7 10.3 1 2.7 2.5 5.1 4.5 7.1 1.9 1.8 4.2 3.2 6.8 4 2.7.9 5.5 1.3 8.3 1.3 1.5 0 2.9-.1 4.2-.2 1.3.1 2.5-.1 3.6-.5z" fill="#FF3366"/>
-              </svg>
-              <span class="orb-tooltip">InDesign</span>
-            </div>
-
-            <!-- Canva -->
-            <div class="floating-orb orb-canva" title="Canva">
-              <svg viewBox="0 0 32 32" class="orb-svg" aria-hidden="true">
-                <defs>
-                  <linearGradient id="canvaCircle" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#00C4CC"/>
-                    <stop offset="100%" stop-color="#7D2AE8"/>
-                  </linearGradient>
-                </defs>
-                <circle cx="16" cy="16" r="15" fill="url(#canvaCircle)"/>
-                <path d="M17.4 20.8c-3.2 0-5.4-2.2-5.4-5.6 0-3.8 2.6-6.4 6.2-6.4 2 0 3.5.8 4.2 2l-1.9 1.5c-.5-.8-1.3-1.3-2.3-1.3-2.3 0-3.8 1.9-3.8 4.3 0 2.4 1.4 3.7 3.4 3.7 1.2 0 2.2-.6 2.8-1.5l1.8 1.5c-1.1 1.4-2.9 2-5 2z" fill="#FFFFFF"/>
-              </svg>
-              <span class="orb-tooltip">Canva</span>
-            </div>
-          </div>
+    <section class="ed-hero" id="hero">
+      <div class="ed-hero-stage">
+        <div class="ed-hero-word-wrap rv">
+          <span class="ed-hero-creative">Creative</span>
+          <h1 class="ed-hero-portfolio">PORTFOLIO</h1>
         </div>
 
-        <!-- Center: Tall Portrait Photo Card (Green Box Area) -->
-        <div class="hero-center-portrait">
-          <div class="hero-avatar-flip-card" tabindex="0" role="img" aria-label="Aman Kumar — 3D Flip Portrait">
-            <div class="avatar-flip-inner">
-              <div class="avatar-flip-front">
-                <img src="assets/images/aman.png" alt="Aman Kumar — UI/UX &amp; Product Designer" />
-                <div class="avatar-glass-pill">
-                  <span class="agp-dot"></span>
-                  <span>Aman Kumar ✦ Atelier</span>
-                </div>
-              </div>
-              <div class="avatar-flip-back">
-                <img src="assets/images/aman-avatar.png" alt="Aman Kumar — Illustrated Portrait" />
-                <div class="avatar-glass-pill">
-                  <span class="agp-dot purple-dot"></span>
-                  <span>Aman Kumar ✦ Alter Ego</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Wing: Top Floating AI Icons (Green Circle), Bottom DESIGNER (Red Box) -->
-        <div class="hero-wing hero-wing-right">
-          <!-- Top Right: Floating AI & Tech Tool Orbs (Hovering & Drifting) -->
-          <div class="hero-floating-zone zone-right" aria-label="AI &amp; Tech Tool Icons">
-            <!-- Claude AI -->
-            <div class="floating-orb orb-claude" title="Claude AI">
-              <svg viewBox="0 0 32 32" class="orb-svg" aria-hidden="true">
-                <path d="M16 6V26M6 16H26M8.9 8.9L23.1 23.1M23.1 8.9L8.9 23.1" stroke="#D97706" stroke-width="3.2" stroke-linecap="round"/>
-              </svg>
-              <span class="orb-tooltip">Claude AI</span>
-            </div>
-
-            <!-- Cursor AI -->
-            <div class="floating-orb orb-cursor" title="Cursor AI">
-              <svg viewBox="0 0 24 24" class="orb-svg" aria-hidden="true">
-                <path d="M11.503.131 1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23" fill="currentColor"/>
-              </svg>
-              <span class="orb-tooltip">Cursor AI</span>
-            </div>
-
-            <!-- Google Stitch -->
-            <div class="floating-orb orb-stitch" title="Google Stitch">
-              <svg viewBox="0 0 28 28" class="orb-svg" aria-hidden="true">
-                <path d="M14 3L16.5 11.5L25 14L16.5 16.5L14 25L11.5 16.5L3 14L11.5 11.5L14 3Z" fill="#4285F4"/>
-                <circle cx="14" cy="14" r="4" fill="#FFFFFF"/>
-                <path d="M14 6V11" stroke="#EA4335" stroke-width="2.2" stroke-linecap="round"/>
-                <path d="M14 17V22" stroke="#34A853" stroke-width="2.2" stroke-linecap="round"/>
-                <path d="M6 14H11" stroke="#FBBC05" stroke-width="2.2" stroke-linecap="round"/>
-                <path d="M17 14H22" stroke="#4285F4" stroke-width="2.2" stroke-linecap="round"/>
-              </svg>
-              <span class="orb-tooltip">Google Stitch</span>
-            </div>
-
-            <!-- Framer -->
-            <div class="floating-orb orb-framer" title="Framer">
-              <svg viewBox="0 0 24 24" class="orb-svg" aria-hidden="true">
-                <path d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z" fill="#0055FF"/>
-              </svg>
-              <span class="orb-tooltip">Framer</span>
-            </div>
-
-            <!-- Notion -->
-            <div class="floating-orb orb-notion" title="Notion">
-              <svg viewBox="0 0 24 24" class="orb-svg" aria-hidden="true">
-                <path fill="currentColor" d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.98-.7-2.053-.607L3.107 2.388c-.466.046-.56.28-.373.466l1.725 1.354zm.746 4.385v11.94c0 .84.42 1.12 1.166 1.073l13.355-.793c.747-.047 1.073-.513 1.073-1.306V7.474c0-.746-.28-1.073-.933-1.026l-13.728.84c-.653.046-.933.42-.933.905zm12.364.56l.093 10.354c0 .373-.14.513-.513.56l-1.213.093c-.373 0-.513-.187-.513-.56l-.093-6.856-4.57 6.95c-.28.42-.607.466-.98.466h-1.027c-.373 0-.513-.233-.513-.606V9.06c0-.373.14-.513.513-.56l1.306-.093c.373 0 .513.187.513.56l.093 6.669 4.385-6.716c.28-.42.607-.466.98-.466h1.493c.373.047.513.28.513.699z"/>
-              </svg>
-              <span class="orb-tooltip">Notion</span>
-            </div>
-
-            <!-- Premiere Pro -->
-            <div class="floating-orb orb-premier" title="Premiere Pro">
-              <svg viewBox="0 0 32 32" class="orb-svg" aria-hidden="true">
-                <rect width="32" height="32" rx="7" fill="#000037"/>
-                <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.25" fill="none" stroke="#EA77FF" stroke-width="1.5"/>
-                <path d="M8 9h5.2c3 0 4.8 1.6 4.8 4.2s-1.8 4.2-4.8 4.2H11v4.6H8V9zm3 5.8h2c1.3 0 2-.6 2-1.7 0-1-.7-1.6-2-1.6H11v3.3z" fill="#EA77FF"/>
-                <path d="M19 12.8h3.1v1.6c.5-1.1 1.4-1.8 2.5-1.8.4 0 .8.1 1.1.2l-.7 2.8c-.4-.1-.8-.2-1.2-.2-1.2 0-2.1.9-2.1 2.5V22H19V12.8z" fill="#EA77FF"/>
-              </svg>
-              <span class="orb-tooltip">Premiere Pro</span>
-            </div>
-          </div>
-
-          <div class="hero-word-box hero-word-designer">
-            <span class="hero-word accent">DESIGNER</span>
-          </div>
-        </div>
-
-      </div>
-
-      <p class="hero-lead-text rv" style="--d:350ms">
-        Hi, I'm <strong>Aman Kumar</strong> — a digital product designer &amp; creative technologist crafting intuitive web &amp; mobile interfaces, scalable design systems, and quiet visual intelligence.
-      </p>
-
-      <div class="hero-actions-wrap rv" style="--d:450ms">
-        <a class="portavia-btn primary" href="#work">
-          <span>Explore Selected Work ↓</span>
-        </a>
-        <a class="portavia-btn secondary" href="#contact">
-          <span>Let's Talk ↗</span>
-        </a>
-        <a class="portavia-btn secondary" href="assets/docs/Aman_Kumar_Resume.pdf" target="_blank" download="Aman_Kumar_Resume.pdf">
-          <span>Download CV 📄</span>
-        </a>
-      </div>
-
-      <!-- Portavia 4-Card Hero Metrics Row -->
-      <div class="hero-metrics-grid rv" style="--d:550ms">
-        <div class="metric-card">
-          <span class="metric-number">04<sup>+</sup></span>
-          <span class="metric-label">Years of Experience</span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-number">15<sup>+</sup></span>
-          <span class="metric-label">Completed Projects</span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-number">100<sup>%</sup></span>
-          <span class="metric-label">Client Satisfaction</span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-number">51<sup>+</sup></span>
-          <span class="metric-label">Countries Reached</span>
+        <div class="ed-hero-portrait rv" style="--d:120ms">
+          <img src="assets/images/aman.png" alt="Aman Kumar — Product &amp; UI/UX Designer" />
         </div>
       </div>
-    </section>
 
-    <!-- Marquee Ticker -->
-    <div class="mq" aria-hidden="true">
-      <div class="mq-track">
-        <span class="fill">UI/UX Architecture</span><span>✦</span>
-        <span>Figma Auto-Layout v5</span><span>✦</span>
-        <span class="fill">Brand Systems &amp; Tokens</span><span>✦</span>
-        <span>Adobe Illustrator</span><span>✦</span>
-        <span class="fill">Design Systems</span><span>✦</span>
-        <span>Adobe Photoshop</span><span>✦</span>
-        <span class="fill">User Research &amp; Flows</span><span>✦</span>
-        <span>DaVinci Resolve</span><span>✦</span>
-        <span class="fill">Wireframing &amp; Prototyping</span><span>✦</span>
-        <span>Adobe XD</span><span>✦</span>
-        <span class="fill">UI/UX Architecture</span><span>✦</span>
-        <span>Figma Auto-Layout v5</span><span>✦</span>
-        <span class="fill">Brand Systems &amp; Tokens</span><span>✦</span>
-        <span>Adobe Illustrator</span><span>✦</span>
-        <span class="fill">Design Systems</span><span>✦</span>
-        <span>Adobe Photoshop</span><span>✦</span>
-        <span class="fill">User Research &amp; Flows</span><span>✦</span>
-        <span>DaVinci Resolve</span><span>✦</span>
-        <span class="fill">Wireframing &amp; Prototyping</span><span>✦</span>
-        <span>Adobe XD</span><span>✦</span>
-      </div>
-    </div>
-
-    <!-- ============================================================
-         02. PORTAVIA SERVICES SECTION ("WHAT I CAN DO FOR YOU")
-         ============================================================ -->
-    <section class="sec portavia-sec" id="services">
-      <div class="wrap">
-        <div class="portavia-eyebrow rv">What I Can Do For You</div>
-        <h2 class="portavia-title rv" style="--d:80ms">Services &amp; <span class="accent">Capabilities</span></h2>
-        <p class="portavia-desc rv" style="--d:120ms">
-          Delivering end-to-end design solutions from initial user research and product architecture to high-fidelity interface design and scalable design systems.
-        </p>
-
-        <div class="services-grid">
-          <!-- Service Card 01 -->
-          <article class="service-card rv" style="--d:100ms">
-            <div class="service-card-top">
-              <span class="service-number">01</span>
-              <div class="service-arrow">↗</div>
-            </div>
-            <h3 class="service-title">UI / UX Design</h3>
-            <p class="service-desc">
-              Transforming complex workflows into intuitive, elegant digital products that delight users and drive business conversion.
-            </p>
-            <ul class="service-features-list">
-              <li class="service-feature-item">Wireframing &amp; interactive rapid prototyping</li>
-              <li class="service-feature-item">User interface design for web &amp; mobile apps</li>
-              <li class="service-feature-item">Usability testing &amp; user feedback analysis</li>
-              <li class="service-feature-item">Interaction design, transitions &amp; micro-animations</li>
-            </ul>
-            <div class="service-pills-row">
-              <span class="service-pill">Figma</span>
-              <span class="service-pill">Design Tokens</span>
-              <span class="service-pill">Web &amp; Mobile</span>
-              <span class="service-pill">Prototyping</span>
-            </div>
-          </article>
-
-          <!-- Service Card 02 -->
-          <article class="service-card rv" style="--d:160ms">
-            <div class="service-card-top">
-              <span class="service-number">02</span>
-              <div class="service-arrow">↗</div>
-            </div>
-            <h3 class="service-title">Design Systems</h3>
-            <p class="service-desc">
-              Building bulletproof, token-driven component architectures that scale across platforms and bridge the gap between design and engineering.
-            </p>
-            <ul class="service-features-list">
-              <li class="service-feature-item">Scalable token architecture &amp; multi-theme variables</li>
-              <li class="service-feature-item">Modular component libraries &amp; pattern documentation</li>
-              <li class="service-feature-item">Figma Auto-layout v5 &amp; interactive component variants</li>
-              <li class="service-feature-item">Zero-friction developer handoff specifications</li>
-            </ul>
-            <div class="service-pills-row">
-              <span class="service-pill">Component Libraries</span>
-              <span class="service-pill">Token Specs</span>
-              <span class="service-pill">Auto-Layout</span>
-              <span class="service-pill">Documentation</span>
-            </div>
-          </article>
-
-          <!-- Service Card 03 -->
-          <article class="service-card rv" style="--d:220ms">
-            <div class="service-card-top">
-              <span class="service-number">03</span>
-              <div class="service-arrow">↗</div>
-            </div>
-            <h3 class="service-title">Web &amp; Frontend Design</h3>
-            <p class="service-desc">
-              Designing responsive, high-performance web experiences with fluid typography, kinetic micro-interactions, and visual distinction.
-            </p>
-            <ul class="service-features-list">
-              <li class="service-feature-item">Responsive website architecture &amp; visual layout</li>
-              <li class="service-feature-item">Modern web performance &amp; fluid typography systems</li>
-              <li class="service-feature-item">Next-gen interactive prototypes &amp; kinetic effects</li>
-              <li class="service-feature-item">Landing page conversion optimization (CRO)</li>
-            </ul>
-            <div class="service-pills-row">
-              <span class="service-pill">Responsive Web</span>
-              <span class="service-pill">HTML / CSS / JS</span>
-              <span class="service-pill">Kinetic Motion</span>
-              <span class="service-pill">Conversion</span>
-            </div>
-          </article>
-
-          <!-- Service Card 04 -->
-          <article class="service-card rv" style="--d:280ms">
-            <div class="service-card-top">
-              <span class="service-number">04</span>
-              <div class="service-arrow">↗</div>
-            </div>
-            <h3 class="service-title">Branding &amp; Visual Identity</h3>
-            <p class="service-desc">
-              Crafting distinct brand identities, typography guidelines, and high-CTR social media visual assets that stand out in crowded feeds.
-            </p>
-            <ul class="service-features-list">
-              <li class="service-feature-item">Logo design &amp; comprehensive visual brand systems</li>
-              <li class="service-feature-item">Visual style guides, typography &amp; color palettes</li>
-              <li class="service-feature-item">Marketing collateral, high-CTR creator graphics &amp; media</li>
-              <li class="service-feature-item">Brand storytelling, voice &amp; messaging frameworks</li>
-            </ul>
-            <div class="service-pills-row">
-              <span class="service-pill">Brand Guidelines</span>
-              <span class="service-pill">Editorial Type</span>
-              <span class="service-pill">Creator Media</span>
-              <span class="service-pill">Illustrator</span>
-            </div>
-          </article>
-        </div>
+      <div class="ed-hero-foot">
+        <span>Aman Kumar</span>
+        <span>Product &amp; UI/UX Designer</span>
       </div>
     </section>
 
     <!-- ============================================================
-         03. PORTAVIA ABOUT ME SECTION
+         02. ABOUT ME CREAM CARD
          ============================================================ -->
-    <section class="sec portavia-sec" id="about">
+    <section class="ed-about-sec" id="about">
       <div class="wrap">
-        <div class="portavia-eyebrow rv">About Me</div>
-        <h2 class="portavia-title rv" style="--d:80ms">Design That Connects <span class="accent">Deeply</span></h2>
-
-        <div class="about-bento-grid">
-          <!-- Left: Profile Card & Specs -->
-          <div class="about-profile-col rv" style="--d:100ms">
-            <div class="about-photo-card">
-              <div class="about-photo-wrap">
-                <img src="assets/images/aman.png" alt="Aman Kumar — UI/UX &amp; Product Designer" loading="lazy" />
+        <div class="ed-cream-card rv">
+          <div class="ed-about-grid">
+            <!-- Left: Oversized ABOUT ME + Overlapping Portrait -->
+            <div class="ed-about-visual">
+              <div class="ed-about-bg-type" aria-hidden="true">
+                ABOUT<br />ME
               </div>
-              <div class="about-photo-meta">
-                <div class="about-name-block">
-                  <span class="an-name">Aman Kumar</span>
-                  <span class="an-role">UI/UX &amp; Product Designer</span>
-                </div>
-                <div class="about-available-badge">
-                  <span class="dot"></span>
-                  <span>Available</span>
-                </div>
+              <div class="ed-about-portrait">
+                <img src="assets/images/aman.png" alt="Aman Kumar Portrait" loading="lazy" />
               </div>
             </div>
 
-            <!-- Quick Contact Spec Box -->
-            <div class="about-contact-quick">
-              <div class="quick-contact-row">
-                <span class="lbl">Location</span>
-                <span class="val">New Delhi, IN (Remote)</span>
-              </div>
-              <div class="quick-contact-row">
-                <span class="lbl">Experience</span>
-                <span class="val">04+ Years Craft</span>
-              </div>
-              <div class="quick-contact-row">
-                <span class="lbl">Direct Mail</span>
-                <span class="val">akpadkill@gmail.com</span>
-              </div>
-              <div class="quick-contact-row">
-                <span class="lbl">Focus</span>
-                <span class="val">UI/UX &amp; Design Systems</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Story Narrative & Quantified Metrics -->
-          <div class="about-story-col rv" style="--d:160ms">
+            <!-- Right: Bio & Core Expertise -->
             <div>
-              <h3 class="about-lead-statement">
-                Design is not just what it looks like. It is how clarity, empathy, and <em>systems move in total sync</em>.
-              </h3>
+              <span class="ed-idx-small">02</span>
+              <span class="ed-script ed-about-name-script">Aman</span>
+              <h2 class="ed-disp ed-about-name-disp">KUMAR</h2>
 
-              <div class="about-paragraphs">
-                <p>
-                  I'm a <strong>UI/UX, Product &amp; Brand Designer</strong> dedicated to turning complex workflows into intuitive, human-centered digital experiences. My process balances exploratory user research with rigorous visual craft, tokenized design systems, and modular components.
-                </p>
-                <p>
-                  Over the past <strong>4+ years</strong>, I have shaped mission-critical enterprise platforms, high-converting EdTech platforms reaching learners across <strong>51+ countries</strong>, and creator media ecosystems generating over <strong>400K+ impressions</strong>.
-                </p>
+              <p class="ed-about-bio">
+                I am a UI/UX, Product &amp; Brand Designer with 4+ years of experience helping teams turn complex
+                workflows into clear, human-centered digital products. I blend user research, design systems, and visual
+                craft to build interfaces people love to use.
+              </p>
+
+              <div class="ed-expertise-title">Core Expertise</div>
+              <ul class="ed-expertise-list">
+                <li>Product Design</li>
+                <li>Branding &amp; Visual Identity</li>
+                <li>Design Systems</li>
+                <li>User Research &amp; Flows</li>
+              </ul>
+
+              <div class="ed-about-actions">
+                <a class="ed-pill-btn ed-pill-btn--crimson" href="assets/docs/Aman_Kumar_Resume.pdf" target="_blank"
+                  download="Aman_Kumar_Resume.pdf">
+                  <span>Download Resume ↗</span>
+                </a>
+                <a class="ed-pill-btn" style="border: 1px solid var(--pill-cream-border); color: var(--ink);"
+                  href="projects.html">
+                  <span>View Selected Works →</span>
+                </a>
               </div>
-
-              <!-- 4 Quantified Achievement Boxes -->
-              <div class="about-achievements-grid">
-                <div class="achievement-box">
-                  <div class="ac-num">04<sup>+</sup></div>
-                  <div class="ac-lbl">Years Visual Craft</div>
-                </div>
-                <div class="achievement-box">
-                  <div class="ac-num">15<sup>+</sup></div>
-                  <div class="ac-lbl">Brand Systems</div>
-                </div>
-                <div class="achievement-box">
-                  <div class="ac-num">51<sup>+</sup></div>
-                  <div class="ac-lbl">Countries Reached</div>
-                </div>
-                <div class="achievement-box">
-                  <div class="ac-num">400K<sup>+</sup></div>
-                  <div class="ac-lbl">Creator Impressions</div>
-                </div>
-              </div>
-            </div>
-
-            <div style="margin-top: 10px;">
-              <a class="portavia-btn primary" href="assets/docs/Aman_Kumar_Resume.pdf" target="_blank" download="Aman_Kumar_Resume.pdf">
-                <span>Download Updated Resume 📄</span>
-              </a>
             </div>
           </div>
         </div>
@@ -641,349 +142,90 @@
     </section>
 
     <!-- ============================================================
-         04. PORTAVIA FEATURED PROJECTS SECTION
+         03. MY EXPERIENCES & EDUCATION
          ============================================================ -->
-    <section class="sec" id="work">
+    <section class="ed-exp-sec" id="experience">
       <div class="wrap">
-        <div class="portavia-eyebrow rv">Featured Projects</div>
-        <h2 class="portavia-title rv" style="--d:80ms">Selected Works &amp; <span class="accent">Case Studies</span></h2>
-        <p class="portavia-desc rv" style="--d:120ms">
-          These selected projects reflect my passion for blending strategy with creativity — solving real problems through thoughtful design, scalable architecture, and impactful storytelling.
-        </p>
+        <div class="ed-exp-header-grid">
+          <div class="rv">
+            <span class="ed-script ed-sec-script">My</span>
+            <h2 class="ed-disp ed-sec-title">EXPERIENCES</h2>
+            <p class="ed-sec-lead">
+              I create engaging digital experiences and brand systems that combine usability, clarity, and measurable
+              business impact.
+            </p>
 
-        <!-- Framer-style Interactive Segment Control -->
-        <div class="works-segment-control rv" style="--d:100ms" role="tablist" aria-label="Works Categories">
-          <button class="ws-tab-btn active" data-view="case-studies" id="tabCaseStudies" role="tab" aria-selected="true" type="button">
-            <span class="ws-tab-dot"></span>
-            <span>Flagship Case Studies</span>
-            <span class="ws-tab-count">04</span>
-          </button>
-          <button class="ws-tab-btn" data-view="graphic-archive" id="tabGraphicArchive" role="tab" aria-selected="false" type="button">
-            <span class="ws-tab-dot"></span>
-            <span>Graphic Design Vault</span>
-            <span class="ws-tab-count">12</span>
-          </button>
-        </div>
-
-        <div class="works-pane active" id="pane-case-studies">
-        <!-- Split Showcase: Sticky Feature Poster + Interactive Editorial List -->
-        <div class="works-showcase-split" id="worksShowcaseSplit">
-
-          <!-- Left Column: Sticky Feature Poster Card -->
-          <aside class="works-poster-col" aria-label="Featured Project Preview">
-            <div class="works-poster-card" id="worksPosterCard">
-              <div class="wp-top">
-                <span class="wp-num" id="wpNum">01</span>
-                <span class="wp-tag" id="wpTag">ENTERPRISE UX</span>
-              </div>
-
-              <div class="wp-visual-stage">
-                <div class="wp-orb orb-nexus" id="wpOrb"></div>
-                <div class="wp-grid-texture" aria-hidden="true"></div>
-                <div class="wp-reticle-circle" aria-hidden="true">
-                  <span>VIEW</span>
+            <div class="ed-exp-list">
+              <article class="ed-exp-item">
+                <div class="ed-exp-top">
+                  <h3 class="ed-exp-role">Brand Designer (Graphic)</h3>
+                  <span class="ed-exp-when">Jun 2026 — Present</span>
                 </div>
-              </div>
+                <p class="ed-exp-org">Career Plan B / Uentree Services Pvt. Ltd. · Gurgaon, IN</p>
+              </article>
 
-              <div class="wp-bottom">
-                <h3 class="wp-title" id="wpTitle">NEXUS AI</h3>
-                <div class="wp-subrow">
-                  <span class="wp-sub" id="wpSub">CONTROL TOWER</span>
-                  <div class="wp-equalizer" aria-label="Telemetry Activity">
-                    <span></span><span></span><span></span><span></span>
-                  </div>
+              <article class="ed-exp-item">
+                <div class="ed-exp-top">
+                  <h3 class="ed-exp-role">Social Media Marketing &amp; Creative Strategy</h3>
+                  <span class="ed-exp-when">Jun 2026 — Present</span>
                 </div>
-              </div>
+                <p class="ed-exp-org">Callience / Uentree Services Pvt. Ltd. · Gurgaon, IN</p>
+              </article>
 
-              <!-- Full Card Click Link -->
-              <a class="wp-card-link" id="wpCardLink" href="nexus.html"
-                aria-label="Explore Nexus AI 3D Walkthrough"></a>
+              <article class="ed-exp-item">
+                <div class="ed-exp-top">
+                  <h3 class="ed-exp-role">Freelance — Social Media &amp; Visual Design</h3>
+                  <span class="ed-exp-when">Mar 2020 — Jun 2024</span>
+                </div>
+                <p class="ed-exp-org">YouTube &amp; Instagram Creators · Remote (98% Satisfaction)</p>
+              </article>
             </div>
-          </aside>
+          </div>
 
-          <!-- Right Column: Editorial Case Study Rows -->
-          <div class="works-list-col" id="projectList">
-
-            <!-- Item 01: Nexus AI -->
-            <article class="case-study-row rv active" data-study="01" data-title="NEXUS AI" data-tag="ENTERPRISE UX"
-              data-sub="CONTROL TOWER" data-color="#D4FF00" data-orb-class="orb-nexus" data-link="nexus.html">
-              <div class="csr-meta-top">
-                <span class="csr-idx">01</span>
-                <span class="csr-date">SEP 2025 — ONGOING</span>
-                <span class="csr-category">UI/UX / DATA VIZ</span>
-              </div>
-              <div class="csr-head">
-                <h3 class="csr-title"><a href="nexus.html">Nexus AI — Logistics Control Tower</a></h3>
-                
-                <button class="csr-peek-btn" type="button" aria-expanded="false" title="Quick Breakdown"><span>✦ Breakdown</span></button>
-                <a class="csr-open-btn" href="nexus.html" aria-label="Open Nexus AI Case Study">
-                  <span class="cob-txt">OPEN</span>
-                  <span class="cob-icon">↗</span>
-                </a>
-              </div>
-
-              <!-- Inline Quick Peek Breakdown Drawer -->
-              <div class="csr-peek-drawer" id="peek-nexus">
-                <div class="csr-peek-grid">
-                  <div class="csr-peek-col">
-                    <h4>// Executive Overview</h4>
-                    <p>Transforms fragmented supply-chain telemetry across siloed TMS &amp; ERP systems into an exception-driven single pane of glass for real-time dispatch teams.</p>
-                    <h4>// Core Deliverables</h4>
-                    <div class="csr-peek-pills">
-                      <span class="csr-peek-pill">Command Cockpit UI</span>
-                      <span class="csr-peek-pill">Hub &amp; Topology Graph</span>
-                      <span class="csr-peek-pill">Exception Priority Queue</span>
-                      <span class="csr-peek-pill">Consignment Context Drawer</span>
-                    </div>
-                    <a href="nexus.html" class="csr-peek-cta-link">Read Full Interactive Case Study ➔</a>
-                  </div>
-                  <div class="csr-peek-col">
-                    <h4>// Measured ROI</h4>
-                    <div class="csr-peek-stats-row">
-                      <div class="csr-peek-stat-box">
-                        <span class="csr-peek-stat-lbl">Triage Time</span>
-                        <span class="csr-peek-stat-num">-42%</span>
-                      </div>
-                      <div class="csr-peek-stat-box">
-                        <span class="csr-peek-stat-lbl">Dispatch SLA</span>
-                        <span class="csr-peek-stat-num">99.4%</span>
-                      </div>
-                      <div class="csr-peek-stat-box">
-                        <span class="csr-peek-stat-lbl">Cognitive Load</span>
-                        <span class="csr-peek-stat-num">Zero</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <p class="csr-desc">Mission-critical dashboard concept for dispatch, fleet telemetry and rapid incident
-                triage.</p>
-              <div class="csr-tags">
-                <span class="csr-tag">Enterprise UX</span>
-                <span class="csr-tag">Real-time systems</span>
-                <span class="csr-tag">Data visualization</span>
-              </div>
-            </article>
-
-            <!-- Item 02: Hushh Wallet -->
-            <article class="case-study-row rv" data-study="02" data-title="HUSHH WALLET" data-tag="MOBILE / PRODUCT"
-              data-sub="DIGITAL WALLET" data-color="#6366F1" data-orb-class="orb-hushh"
-              data-link="https://github.com/AMANKUMAR7562">
-              <div class="csr-meta-top">
-                <span class="csr-idx">02</span>
-                <span class="csr-date">JAN 2025 — MAR 2025</span>
-                <span class="csr-category">MOBILE / PRODUCT</span>
-              </div>
-              <div class="csr-head">
-                <h3 class="csr-title"><a href="https://github.com/AMANKUMAR7562" target="_blank" rel="noopener">Hushh
-                    Wallet — Digital Wallet</a></h3>
-                <a class="csr-open-btn" href="https://github.com/AMANKUMAR7562" target="_blank" rel="noopener"
-                  aria-label="Open Hushh Wallet project">
-                  <span class="cob-txt">OPEN</span>
-                  <span class="cob-icon">↗</span>
-                </a>
-              </div>
-              <p class="csr-desc">Security-first mobile wallet concept built around low-friction transfers, biometric
-                entry and clear transaction states.</p>
-              <div class="csr-tags">
-                <span class="csr-tag">FinTech</span>
-                <span class="csr-tag">Mobile UX</span>
-                <span class="csr-tag">Design system</span>
-              </div>
-            </article>
-
-            <!-- Item 03: Urban Cart - E-Commerce App UI Redesign -->
-            <article class="case-study-row rv" data-study="03" data-title="URBAN CART" data-tag="MOBILE / E-COMMERCE"
-              data-sub="APP UI REDESIGN" data-color="#5B51D8" data-orb-class="orb-urbancart"
-              data-link="urban-cart.html">
-              <div class="csr-meta-top">
-                <span class="csr-idx">03</span>
-                <span class="csr-date">ACADEMIC UI REDESIGN</span>
-                <span class="csr-category">MOBILE / E-COMMERCE</span>
-              </div>
-              <div class="csr-head">
-                <h3 class="csr-title"><a href="urban-cart.html">Urban Cart — E-Commerce App UI Redesign</a></h3>
-                
-                <button class="csr-peek-btn" type="button" aria-expanded="false" title="Quick Breakdown"><span>✦ Breakdown</span></button>
-                <a class="csr-open-btn" href="urban-cart.html" aria-label="Open Urban Cart Case Study">
-                  <span class="cob-txt">OPEN</span>
-                  <span class="cob-icon">↗</span>
-                </a>
-              </div>
-
-              <!-- Inline Quick Peek Breakdown Drawer -->
-              <div class="csr-peek-drawer" id="peek-urban">
-                <div class="csr-peek-grid">
-                  <div class="csr-peek-col">
-                    <h4>// Executive Overview</h4>
-                    <p>Modern mobile commerce UI overhaul addressing visual clutter and cognitive strain, streamlining the product discovery-to-checkout sequence into under 4 frictionless steps.</p>
-                    <h4>// Core Deliverables</h4>
-                    <div class="csr-peek-pills">
-                      <span class="csr-peek-pill">One-Tap Quick Cart</span>
-                      <span class="csr-peek-pill">Smart Filtering Drawer</span>
-                      <span class="csr-peek-pill">Atomic Design System</span>
-                      <span class="csr-peek-pill">Live Courier Telemetry</span>
-                    </div>
-                    <a href="urban-cart.html" class="csr-peek-cta-link">Read Full Interactive Case Study ➔</a>
-                  </div>
-                  <div class="csr-peek-col">
-                    <h4>// Measured ROI</h4>
-                    <div class="csr-peek-stats-row">
-                      <div class="csr-peek-stat-box">
-                        <span class="csr-peek-stat-lbl">Cart Abandonment</span>
-                        <span class="csr-peek-stat-num">-27%</span>
-                      </div>
-                      <div class="csr-peek-stat-box">
-                        <span class="csr-peek-stat-lbl">Checkout Speed</span>
-                        <span class="csr-peek-stat-num">2.8x</span>
-                      </div>
-                      <div class="csr-peek-stat-box">
-                        <span class="csr-peek-stat-lbl">Delight Rating</span>
-                        <span class="csr-peek-stat-num">4.9/5</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <p class="csr-desc">End-to-end mobile shopping interface redesign featuring clean typography, modern
-                component systems, intuitive product cards, and transparent checkout UI.</p>
-              <div class="csr-tags">
-                <span class="csr-tag">UI Design</span>
-                <span class="csr-tag">Visual System</span>
-                <span class="csr-tag">Figma Prototype</span>
-              </div>
-            </article>
-
-            <!-- Item 04: E-Commerce Website -->
-            <article class="case-study-row rv" data-study="04" data-title="STOREFRONT UI" data-tag="WEB / FRONTEND"
-              data-sub="UI + DEVELOPMENT" data-color="#00E5FF" data-orb-class="orb-ecom-web"
-              data-link="https://github.com/AMANKUMAR7562">
-              <div class="csr-meta-top">
-                <span class="csr-idx">04</span>
-                <span class="csr-date">MAY 2025 — JUL 2025</span>
-                <span class="csr-category">WEB / FRONTEND</span>
-              </div>
-              <div class="csr-head">
-                <h3 class="csr-title"><a href="https://github.com/AMANKUMAR7562" target="_blank"
-                    rel="noopener">E-Commerce Website — UI + Development</a></h3>
-                <a class="csr-open-btn" href="https://github.com/AMANKUMAR7562" target="_blank" rel="noopener"
-                  aria-label="Open E-Commerce Website project">
-                  <span class="cob-txt">OPEN</span>
-                  <span class="cob-icon">↗</span>
-                </a>
-              </div>
-              <p class="csr-desc">Responsive storefront architecture with reusable components, search/filter
-                interactions and tokenized styling.</p>
-              <div class="csr-tags">
-                <span class="csr-tag">Frontend</span>
-                <span class="csr-tag">Design tokens</span>
-                <span class="csr-tag">Responsive systems</span>
-              </div>
-            </article>
-
+          <div class="ed-exp-photo-frame rv" style="--d:120ms">
+            <img src="assets/images/aman.png" alt="Aman Kumar Studio Portrait" loading="lazy" />
+            <div class="ed-exp-photo-caption">
+              <span>New Delhi, IN · Global Remote</span>
+              <span>04+ Years Craft ✦</span>
+            </div>
           </div>
         </div>
 
-        </div><!-- /works-pane case-studies -->
+        <!-- Education Cream Card -->
+        <div class="ed-cream-card ed-edu-card rv">
+          <div class="ed-edu-visual">
+            <div class="ed-edu-circle" aria-hidden="true"></div>
+            <img src="assets/images/aman-avatar.png" alt="Aman Kumar Illustrated Portrait" loading="lazy" />
+          </div>
 
-        <!-- Pane 02: Graphic Design Vault -->
-        <div class="works-pane" id="pane-graphic-archive">
-        <!-- Lower Part: Graphic Design Archive -->
-        <div class="works-subhead rv" id="gallery" style="margin-top:64px;">
           <div>
-            <h3>Graphic Design Archive</h3>
-            <p class="g-sub" style="margin:6px 0 0 0;">Curated visual identities, YouTube architecture &amp; high-CTR
-              assets.</p>
-          </div>
-          <span>Curated Vault (12)</span>
-        </div>
-
-        <!-- Gallery Filter Tabs -->
-        <div class="gallery-filter rv" style="--d:120ms">
-          <button class="g-tab active" data-filter="all">All Designs (12)</button>
-          <button class="g-tab" data-filter="banners">Banners</button>
-          <button class="g-tab" data-filter="thumbnails">Thumbnails</button>
-          <button class="g-tab" data-filter="headers">Headers</button>
-        </div>
-
-        <!-- Gallery Grid (Rendered dynamically via js/gallery.js) -->
-        <div class="gallery-grid" id="galleryGrid"></div>
-
-        </div><!-- /works-pane graphic-archive -->
-      </div>
-    </section>
-
-    <!-- ============================================================
-         05. PORTAVIA TESTIMONIALS SECTION
-         ============================================================ -->
-    <section class="sec portavia-sec" id="testimonials">
-      <div class="wrap">
-        <div class="portavia-eyebrow rv">Testimonials</div>
-        <h2 class="portavia-title rv" style="--d:80ms">What Clients &amp; Partners <span class="accent">Say</span></h2>
-        <p class="portavia-desc rv" style="--d:120ms">
-          Here’s what founders, collaborators, and product directors have shared about their experience working together. Their trust and satisfaction motivate me to continue delivering designs that make an impact.
-        </p>
-
-        <div class="testimonials-grid">
-          <!-- Testimonial 01 -->
-          <article class="testimonial-card rv" style="--d:100ms">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-quote">
-              "Aman truly understood our vision and turned complex workflow requirements into an intuitive, visually stunning product. The results went far beyond our expectations!"
-            </p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">SJ</div>
-              <div class="reviewer-info">
-                <div class="r-name">Sarah Jenkins</div>
-                <div class="r-role">Product Director · SaaS Platform</div>
+            <h2 class="ed-disp ed-edu-title">EDUCATION</h2>
+            <div class="ed-edu-rows">
+              <div class="ed-edu-row">
+                <span class="ed-edu-year">2022 - 2026</span>
+                <div>
+                  <div class="ed-edu-deg">B.Tech in Computer Science &amp; Engineering</div>
+                  <div class="ed-edu-school">Lovely Professional University · Punjab, IN — bridging engineering systems
+                    with human-centered product design.</div>
+                </div>
               </div>
-            </div>
-          </article>
 
-          <!-- Testimonial 02 -->
-          <article class="testimonial-card rv" style="--d:180ms">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-quote">
-              "His design systems thinking and attention to typography completely transformed our platform. We saw an immediate 35% improvement in user onboarding completion."
-            </p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">MC</div>
-              <div class="reviewer-info">
-                <div class="r-name">Michael Chen</div>
-                <div class="r-role">Co-Founder &amp; CTO · EdTech</div>
+              <div class="ed-edu-row">
+                <span class="ed-edu-year">2021 - 2022</span>
+                <div>
+                  <div class="ed-edu-deg">Senior Secondary (Class XII CBSE)</div>
+                  <div class="ed-edu-school">Kendriya Vidyalaya Delhi Cantt · Science &amp; Computer Science Stream.
+                  </div>
+                </div>
               </div>
-            </div>
-          </article>
 
-          <!-- Testimonial 03 -->
-          <article class="testimonial-card rv" style="--d:260ms">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-quote">
-              "Fast, communicative, and exceptionally skilled. From wireframes to final Figma design tokens, Aman's craft is world-class. Highly recommended."
-            </p>
-            <div class="reviewer-meta">
-              <div class="reviewer-avatar">DM</div>
-              <div class="reviewer-info">
-                <div class="r-name">David Miller</div>
-                <div class="r-role">Creative Director · Design Agency</div>
+              <div class="ed-edu-row">
+                <span class="ed-edu-year">2019 - 2020</span>
+                <div>
+                  <div class="ed-edu-deg">Secondary School (Class X CBSE)</div>
+                  <div class="ed-edu-school">Kendriya Vidyalaya Delhi Cantt · New Delhi, IN.</div>
+                </div>
               </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- Portavia Highlights Banner -->
-        <div class="testimonials-highlights-banner rv" style="--d:150ms">
-          <div class="thb-text">
-            I’ve worked with 15+ happy brands &amp; global clients
-          </div>
-          <div class="thb-stats">
-            <div class="thb-stat-item">
-              <b>100%</b>
-              <span>Satisfaction Rate</span>
-            </div>
-            <div class="thb-stat-item">
-              <b>+40%</b>
-              <span>Conversion Growth</span>
             </div>
           </div>
         </div>
@@ -991,88 +233,30 @@
     </section>
 
     <!-- ============================================================
-         06. PORTAVIA FREQUENTLY ASKED QUESTIONS (FAQ) SECTION
+         04. SAMPLE PROJECTS & ALTERNATING CASE STUDIES
          ============================================================ -->
-    <section class="sec portavia-sec" id="faq">
+    <section class="ed-projects-sec" id="projects">
       <div class="wrap">
-        <div class="faq-layout-grid">
-          <!-- Sticky Header Column -->
-          <div class="faq-sticky-col rv">
-            <div class="portavia-eyebrow">Frequently Asked Questions</div>
-            <h2 class="portavia-title">Questions &amp; <span class="accent">Answers</span></h2>
-            <p class="portavia-desc">
-              Here are answers to some of the most common questions I receive as a UI/UX &amp; product designer. If you don’t see your question here, feel free to reach out directly!
+        <!-- Intro + Polaroid Stack -->
+        <div class="ed-projects-intro" style="margin-bottom: 0;">
+          <div class="rv">
+            <span class="ed-script ed-sec-script">Sample</span>
+            <h2 class="ed-disp ed-sec-title">PROJECTS</h2>
+            <p class="ed-sec-lead">
+              A selection of recent work across product design, enterprise systems, mobile commerce, and brand identity
+              — from early research to the final pixel.
             </p>
-            <a class="portavia-btn primary" href="#contact">
-              <span>Ask a Question ↗</span>
+            <a class="ed-pill-btn ed-pill-btn--cream" href="projects.html">
+              <span>View all projects →</span>
             </a>
           </div>
 
-          <!-- Interactive Accordion Column -->
-          <div class="faq-list-col rv" style="--d:150ms">
-            <!-- FAQ 1 -->
-            <div class="faq-accordion-item active">
-              <button class="faq-trigger-btn" type="button" aria-expanded="true">
-                <span>01. What design services do you offer?</span>
-                <span class="faq-chevron">+</span>
-              </button>
-              <div class="faq-drawer">
-                <div class="faq-drawer-content">
-                  I specialize in comprehensive UI/UX design for web and mobile applications, end-to-end design systems creation, interactive prototyping, brand identity design, and high-performance frontend visual architecture.
-                </div>
-              </div>
+          <div class="ed-polaroid-stack rv" style="--d:120ms">
+            <div class="ed-polaroid ed-polaroid--back">
+              <img src="assets/works/nexus/nexus-command-center.png" alt="Nexus AI Preview" loading="lazy" />
             </div>
-
-            <!-- FAQ 2 -->
-            <div class="faq-accordion-item">
-              <button class="faq-trigger-btn" type="button" aria-expanded="false">
-                <span>02. How does your design process work?</span>
-                <span class="faq-chevron">+</span>
-              </button>
-              <div class="faq-drawer">
-                <div class="faq-drawer-content">
-                  My process follows four structured phases: 1. Discovery &amp; research (understanding users, business goals, and technical boundaries), 2. Information architecture &amp; wireframes, 3. High-fidelity visual design &amp; interactive prototypes, and 4. Design tokens and developer handoff documentation.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 3 -->
-            <div class="faq-accordion-item">
-              <button class="faq-trigger-btn" type="button" aria-expanded="false">
-                <span>03. How long does a project usually take?</span>
-                <span class="faq-chevron">+</span>
-              </button>
-              <div class="faq-drawer">
-                <div class="faq-drawer-content">
-                  Timelines depend on scope. A targeted design sprint or high-converting landing page typically takes 1–2 weeks. Comprehensive product redesigns, full mobile applications, and enterprise design systems typically span 4–8 weeks with iterative milestone reviews.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 4 -->
-            <div class="faq-accordion-item">
-              <button class="faq-trigger-btn" type="button" aria-expanded="false">
-                <span>04. What deliverables do I receive upon completion?</span>
-                <span class="faq-chevron">+</span>
-              </button>
-              <div class="faq-drawer">
-                <div class="faq-drawer-content">
-                  You receive clean, production-ready Figma source files with Auto-Layout v5 components, responsive layouts, design token libraries, clickable interactive prototypes, and exported high-resolution assets ready for engineering implementation.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 5 -->
-            <div class="faq-accordion-item">
-              <button class="faq-trigger-btn" type="button" aria-expanded="false">
-                <span>05. How do you collaborate with engineering teams?</span>
-                <span class="faq-chevron">+</span>
-              </button>
-              <div class="faq-drawer">
-                <div class="faq-drawer-content">
-                  Having a background in Computer Science (B.Tech CSE), I speak developers' language. I organize Figma files with design tokens, responsive breakpoints, state variants, and exact CSS property specifications so developers can build with zero ambiguity.
-                </div>
-              </div>
+            <div class="ed-polaroid ed-polaroid--front">
+              <img src="assets/works/urbancart/home.png" alt="Urban Cart Preview" loading="lazy" />
             </div>
           </div>
         </div>
@@ -1080,343 +264,220 @@
     </section>
 
     <!-- ============================================================
-         07. EXPERIENCE & JOURNEY SECTION
+         05. OUR CLIENTS SAY (TESTIMONIALS)
          ============================================================ -->
-    <section class="sec" id="experience">
+    <section class="ed-testimonials-sec" id="testimonials">
       <div class="wrap">
-        <div class="portavia-eyebrow rv">Career Milestones</div>
-        <h2 class="portavia-title rv" style="--d:80ms">Experience &amp; <span class="accent">Credentials</span></h2>
+        <span class="ed-script ed-sec-script rv">Our</span>
+        <h2 class="ed-disp ed-sec-title rv" style="--d:60ms">CLIENTS SAY</h2>
 
-        <div style="margin-top:30px">
-          <div class="xp-row rv">
-            <span class="xp-when">Jun 2026 — Present</span>
-            <div>
-              <div class="xp-role">Brand Designer (Graphic)</div>
-              <div class="xp-org">Career Plan B / Uentree Services Pvt. Ltd. · Global education &amp; career consultancy across 51+ countries</div>
-              <ul class="xp-bullets">
-                <li>Collaborated with cross-functional teams to define and implement visual design assets for a global education &amp; career consultancy operating across 51+ countries, ensuring alignment with brand and UX goals.</li>
-                <li>Design social media creatives, blog imagery, campaign assets, and marketing collateral; refine work through feedback to strengthen visual consistency.</li>
-                <li>Maintain visual guidelines and reusable design systems across brand touchpoints; participate in design reviews and implement revisions.</li>
-              </ul>
+        <div class="ed-testimonials-grid">
+          <article class="ed-t-card rv" style="--d:80ms">
+            <div class="ed-t-author">
+              <div class="ed-t-avatar">SJ</div>
+              <div>
+                <div class="ed-t-name">Sarah Jenkins</div>
+                <div class="ed-t-role">Product Director · SaaS Platform</div>
+              </div>
             </div>
-            <span class="xp-place">Gurgaon, IN</span>
-          </div>
+            <div class="ed-t-stars">★★★★★</div>
+            <p class="ed-t-quote">
+              "Aman truly understood our vision and turned complex workflow requirements into an intuitive, visually
+              stunning product. Every detail felt intentional."
+            </p>
+          </article>
 
-          <div class="xp-row rv" style="--d:70ms">
-            <span class="xp-when">Jun 2026 — Present</span>
-            <div>
-              <div class="xp-role">Social Media Marketing &amp; Creative Strategy</div>
-              <div class="xp-org">Callience / Uentree Services Pvt. Ltd. · AI Voice-Agent &amp; Product Communication</div>
-              <ul class="xp-bullets">
-                <li>Plan social media content calendars and product-led marketing content for LinkedIn, Instagram, Facebook, X, and YouTube to communicate product value and support lead generation.</li>
-                <li>Create campaign concepts, product explainers, carousels, promotional videos, reels, motion graphics, scripts, and platform-specific copy.</li>
-                <li>Support and execute social media campaigns and advertising initiatives, coordinating creative assets, messaging, and publishing to promote Callience’s AI voice-agent product.</li>
-                <li>Translate product capabilities into clear marketing messages and consistent brand communication across digital channels.</li>
-              </ul>
+          <article class="ed-t-card rv" style="--d:140ms">
+            <div class="ed-t-author">
+              <div class="ed-t-avatar">MC</div>
+              <div>
+                <div class="ed-t-name">Michael Chen</div>
+                <div class="ed-t-role">Co-Founder &amp; CTO · EdTech</div>
+              </div>
             </div>
-            <span class="xp-place">Gurgaon, IN</span>
-          </div>
+            <div class="ed-t-stars">★★★★★</div>
+            <p class="ed-t-quote">
+              "His design systems thinking and attention to typography completely transformed our platform. We saw an
+              immediate 35% lift in onboarding completion."
+            </p>
+          </article>
 
-          <div class="xp-row rv" style="--d:140ms">
-            <span class="xp-when">Jul 2025 — Oct 2025</span>
-            <div>
-              <div class="xp-role">Deputy Delivery Hub Manager — Operations</div>
-              <div class="xp-org">Zepto Pvt. Ltd. (Kiranakart Technologies) · Industry Traineeship</div>
-              <ul class="xp-bullets">
-                <li>Gained firsthand exposure to end-user workflows and operational pain points in a high-growth product environment, developing a user-centric perspective on how design decisions affect real-world usability.</li>
-                <li>Observed how cross-functional teams collaborate under pressure, strengthening understanding of stakeholder communication and iterative feedback cycles — directly applicable to design review and implementation processes.</li>
-              </ul>
+          <article class="ed-t-card rv" style="--d:200ms">
+            <div class="ed-t-author">
+              <div class="ed-t-avatar">DM</div>
+              <div>
+                <div class="ed-t-name">David Miller</div>
+                <div class="ed-t-role">Creative Director · Design Agency</div>
+              </div>
             </div>
-            <span class="xp-place">Delhi NCR</span>
-          </div>
-
-          <div class="xp-row rv" style="--d:210ms">
-            <span class="xp-when">Mar 2020 — Jun 2024</span>
-            <div>
-              <div class="xp-role">Freelance — Social Media &amp; Visual Design</div>
-              <div class="xp-org">YouTube &amp; Instagram Creators · Remote</div>
-              <ul class="xp-bullets">
-                <li>Thumbnails, channel art, posts, and promotional banners for multiple creators — Canva, Photoshop, Illustrator, Figma.</li>
-                <li>Developed brand identity elements: logos, colour palettes, style guides for growing digital channels.</li>
-                <li>Produced end-to-end promotional graphics for events, product launches, and social media campaigns.</li>
-                <li>Maintained a 98% client satisfaction rate through iterative feedback and consistent visual quality.</li>
-              </ul>
-            </div>
-            <span class="xp-place">Remote</span>
-          </div>
+            <div class="ed-t-stars">★★★★★</div>
+            <p class="ed-t-quote">
+              "Fast, communicative, and exceptionally organized. From wireframes to final Figma design tokens, Aman's
+              craft is world-class."
+            </p>
+          </article>
         </div>
-
-        <div class="xsub rv">Formal Education</div>
-        <div>
-          <div class="xp-row rv">
-            <span class="xp-when">2022 — 2026</span>
-            <div>
-              <div class="xp-role">B.Tech in Computer Science &amp; Engineering</div>
-              <div class="xp-org">Lovely Professional University · Punjab, IN</div>
-            </div>
-            <span class="xp-place">Punjab, IN</span>
-          </div>
-
-          <div class="xp-row rv" style="--d:60ms">
-            <span class="xp-when">2021 — 2022</span>
-            <div>
-              <div class="xp-role">Senior Secondary (Class XII CBSE)</div>
-              <div class="xp-org">Kendriya Vidyalaya Delhi Cantt · Science &amp; Computer Science Stream</div>
-            </div>
-            <span class="xp-place">New Delhi</span>
-          </div>
-
-          <div class="xp-row rv" style="--d:120ms">
-            <span class="xp-when">2019 — 2020</span>
-            <div>
-              <div class="xp-role">Secondary School (Class X CBSE)</div>
-              <div class="xp-org">Kendriya Vidyalaya Delhi Cantt</div>
-            </div>
-            <span class="xp-place">New Delhi</span>
-          </div>
-        </div>
-
-        <!-- Verified Professional Certifications -->
-        <div class="cert-section rv" style="--d:150ms">
-          <div class="cert-header">
-            <div class="slabel">Credentials &amp; Continuous Learning</div>
-            <h3>Verified Professional <em>Certifications</em></h3>
-          </div>
-
-          <!-- Interactive Credentials Teaser (Click to Expand All) -->
-          <div class="cert-teaser-card rv" id="certTeaserCard" role="button" tabindex="0" aria-expanded="false" title="Click to view all 5 verified certifications">
-            <div class="cert-teaser-left">
-              <div class="cert-teaser-badge">✦</div>
-              <div>
-                <div class="cert-teaser-title">Verified Professional Credentials &amp; Certifications</div>
-                <div class="cert-teaser-sub">NPTEL (IIT) • Meta • Google • Interaction Design Foundation</div>
-              </div>
-            </div>
-            <div class="cert-teaser-btn">
-              <span id="certTeaserBtnTxt">View All Credentials (05)</span>
-              <span id="certTeaserChevron" style="transition:transform 0.3s ease; display:inline-block;">↓</span>
-            </div>
-          </div>
-
-          <div class="cert-drawer" id="certDrawer">
-
-          <div class="cert-grid">
-            <div class="cert-card">
-              <div class="cert-top">
-                <span class="cert-badge">✦ NPTEL Certified</span>
-                <span class="cert-date">Nov 2024</span>
-              </div>
-              <div>
-                <h4 class="cert-title">Cyber Security &amp; Privacy</h4>
-                <p class="cert-issuer">National Programme on Technology Enhanced Learning (IIT)</p>
-              </div>
-              <div class="cert-tags">
-                <span class="cert-tag">Cyber Security</span>
-                <span class="cert-tag">Privacy Systems</span>
-                <span class="cert-tag">NPTEL</span>
-              </div>
-            </div>
-
-            <div class="cert-card">
-              <div class="cert-top">
-                <span class="cert-badge">✦ Udemy Verified</span>
-                <span class="cert-date">Oct 2023</span>
-              </div>
-              <div>
-                <h4 class="cert-title">Data Structures &amp; Algorithms</h4>
-                <p class="cert-issuer">Algorithmic Problem Solving, Data Structures &amp; Optimization</p>
-              </div>
-              <div class="cert-tags">
-                <span class="cert-tag">Data Structures</span>
-                <span class="cert-tag">Algorithms</span>
-                <span class="cert-tag">Udemy</span>
-              </div>
-            </div>
-
-            <div class="cert-card">
-              <div class="cert-top">
-                <span class="cert-badge">✦ Industry Credential</span>
-                <span class="cert-date">2024</span>
-              </div>
-              <div>
-                <h4 class="cert-title">Enterprise UI/UX Systems &amp; Prototyping</h4>
-                <p class="cert-issuer">Design Tokens, Design Systems, Figma Variables &amp; User Flow Architecture</p>
-              </div>
-              <div class="cert-tags">
-                <span class="cert-tag">Design Systems</span>
-                <span class="cert-tag">Figma Tokens</span>
-                <span class="cert-tag">Interactive Prototyping</span>
-              </div>
-            </div>
-          </div>
-          </div><!-- /certDrawer -->
       </div>
     </section>
 
     <!-- ============================================================
-         08. PORTAVIA CONTACT SECTION ("LET'S WORK TOGETHER")
+         06. LET'S CONNECT / THANK YOU CARD
          ============================================================ -->
-    <section class="portavia-sec portavia-contact-section" id="contact">
+    <section class="ed-connect-sec" id="contact">
       <div class="wrap">
-        <!-- Portavia Huge Collaboration Banner -->
-        <div class="portavia-collab-banner rv" style="--d:100ms">
-          <div class="portavia-eyebrow">Let's Work Together</div>
-          <h2 class="collab-huge-title">
-            LET'S WORK <span class="accent">TOGETHER</span>
-          </h2>
-          <p class="collab-subtitle">
-            Let’s build something impactful together — whether it’s your brand, your product, or your next big idea.
-          </p>
-        </div>
+        <div class="ed-connect-card rv">
+          <div class="ed-connect-left">
+            <span class="ed-script ed-sec-script">Let's Connect</span>
+            <h2 class="ed-disp ed-connect-title">THANK YOU</h2>
+            <p class="ed-connect-sub">Let's create something meaningful together.</p>
 
-        <!-- Contact Bento Grid -->
-        <div class="contact-bento-grid">
-          <!-- Left: Direct Channels & Socials -->
-          <div class="contact-channels-col rv" style="--d:200ms">
-            <!-- Email Card -->
-            <div class="channel-card">
-              <span class="cc-lbl">Direct Email</span>
-              <a class="cc-val" href="mailto:akpadkill@gmail.com">akpadkill@gmail.com ↗</a>
+            <div class="ed-connect-pills">
+              <a class="ed-pill-btn ed-pill-btn--cream" href="tel:+918851284569">+91 88512 84569</a>
+              <a class="ed-pill-btn ed-pill-btn--cream" href="mailto:akpadkill@gmail.com">akpadkill@gmail.com</a>
+              <a class="ed-pill-btn ed-pill-btn--outline" href="https://linkedin.com/in/aman7562" target="_blank"
+                rel="noopener">LinkedIn ↗</a>
+              <a class="ed-pill-btn ed-pill-btn--outline" href="https://github.com/AMANKUMAR7562" target="_blank"
+                rel="noopener">GitHub ↗</a>
             </div>
 
-            <!-- Phone / Location Card -->
-            <div class="channel-card">
-              <span class="cc-lbl">Location &amp; Availability</span>
-              <div style="font-family: var(--disp); font-size: 1.3rem; font-weight: 700; color: var(--ink); margin-bottom: 4px;">
-                New Delhi, India (Global Remote)
-              </div>
-              <span style="font-size: 0.86rem; color: var(--mut);">Available for full-time roles &amp; high-impact design contracts</span>
-            </div>
-
-            <!-- Social Links Grid -->
-            <div class="channel-socials-grid">
-              <a class="social-pill-btn" href="https://linkedin.com/in/aman7562" target="_blank" rel="noopener">
-                <span>LinkedIn</span>
-                <span>↗</span>
-              </a>
-              <a class="social-pill-btn" href="https://github.com/AMANKUMAR7562" target="_blank" rel="noopener">
-                <span>GitHub</span>
-                <span>↗</span>
-              </a>
-              <a class="social-pill-btn" href="tel:+918851284569">
-                <span>+91 88512 84569</span>
-                <span>↗</span>
-              </a>
-              <a class="social-pill-btn" href="assets/docs/Aman_Kumar_Resume.pdf" target="_blank" download="Aman_Kumar_Resume.pdf">
-                <span>Resume PDF</span>
-                <span>↓</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right: Interactive Inquiry Form -->
-          <div class="contact-form-wrap rv" style="--d:300ms; margin: 0;">
-            <div class="form-header">
-              <h3 style="font-family: var(--disp); font-size: 1.8rem; font-weight: 700; text-transform: uppercase; color: var(--ink);">Direct Transmission</h3>
-              <p>Have a product design inquiry, brand project, or open role? Send a message directly.</p>
-            </div>
-            <form id="contactForm" class="contact-form" novalidate>
-            <input type="hidden" name="_subject" value="✦ New Portfolio Inquiry from Aman's Website" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="hidden" name="_template" value="table" />
-            <div class="form-row">
-              <div class="form-group">
-                <label class="form-label" for="formName">Full Name *</label>
-                <input class="form-input" type="text" id="formName" name="name" placeholder="Alex Mercer" required />
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="formEmail">Email Address *</label>
-                <input class="form-input" type="email" id="formEmail" name="email" placeholder="alex@company.com"
+            <form id="contactForm" class="ed-contact-form" novalidate>
+              <div class="ed-form-row">
+                <input class="ed-input" type="text" id="formName" name="name" placeholder="Your Name *" required />
+                <input class="ed-input" type="email" id="formEmail" name="email" placeholder="Email Address *"
                   required />
               </div>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="formService">Engagement Scope</label>
-              <select class="form-input" id="formService" name="service">
-                <option value="Enterprise UI/UX Design System">Enterprise UI/UX &amp; Design System</option>
-                <option value="Interactive Product Design &amp; Prototyping">Interactive Product Design &amp;
-                  Prototyping</option>
-                <option value="Brand Identity &amp; High-CTR Media">Brand Identity &amp; High-CTR Media</option>
+              <select class="ed-input" id="formService" name="service">
+                <option value="Enterprise UI/UX Design System">UI/UX &amp; Design Systems</option>
+                <option value="Interactive Product Design &amp; Prototyping">Product Design &amp; Prototyping</option>
+                <option value="Brand Identity &amp; High-CTR Media">Brand Identity &amp; Visual Media</option>
                 <option value="Full-Time / Contract Role">Full-Time / Contract Role</option>
-                <option value="Other Exploration">Other Exploration</option>
               </select>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="formMessage">Project Context or Message *</label>
-              <textarea class="form-textarea" id="formMessage" name="message"
-                placeholder="Briefly describe your objectives, timelines, or role details..." required></textarea>
-            </div>
-            <div class="form-btn-wrap">
-              <button type="submit" id="contactSubmitBtn" class="form-submit-btn">
-                <span>Send Message</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <path d="M7 17L17 7M17 7H7M17 7V17" />
-                </svg>
-              </button>
-            </div>
-            <div id="contactStatusMsg" class="form-status"></div>
-          </form>
+              <textarea class="ed-input" id="formMessage" name="message"
+                placeholder="Tell me about your project or role..." required></textarea>
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+                <button type="submit" id="contactSubmitBtn" class="ed-pill-btn ed-pill-btn--cream">
+                  <span>Send Message →</span>
+                </button>
+                <div id="contactStatusMsg" class="form-status"></div>
+              </div>
+            </form>
+          </div>
+
+          <div class="ed-connect-portrait">
+            <img src="assets/images/aman-avatar.png" alt="Aman Kumar" loading="lazy" />
           </div>
         </div>
-
-        <p class="c-hint rv" style="--d:400ms; text-align: center; margin-top: 40px; margin-bottom: 20px;">
-          psst — try typing <b>aman</b> anywhere or switch themes in the header ✦
-        </p>
       </div>
     </section>
 
   </main>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visual Archive Screen Detail">
-    <div class="lb-top">
-      <div class="lb-title-wrap">
-        <h3 id="lbTitle">Screen Title</h3>
-        <p id="lbDesc">Screen description and UX context</p>
-      </div>
-      <div class="lb-actions">
-        <button class="lb-close" id="lbClose" aria-label="Close Lightbox">✕</button>
-      </div>
-    </div>
-
-    <div class="lb-body">
-      <button class="lb-nav-btn prev" id="lbPrev" aria-label="Previous Screen">←</button>
-      <div class="lb-img-wrap">
-        <img id="lbImg" src="" alt="Visual screen preview" />
-      </div>
-      <button class="lb-nav-btn next" id="lbNext" aria-label="Next Screen">→</button>
-    </div>
-
-    <div class="lb-bottom">
-      <span class="lb-counter"><span id="lbCurrent">01</span> / <span id="lbTotal">12</span> · <b>Graphic Design
-          Archive</b></span>
-      <span>Use Arrow Keys (← / →) or Esc to navigate</span>
-    </div>
-  </div>
-
   <!-- Footer -->
-  <footer>
-    <div class="f-bar">
-      <span>© 2026 <b>Aman Kumar</b> — Designed &amp; Crafted with Precision</span>
-      <button id="top">Back to top ↑</button>
+  <footer class="ed-footer">
+    <div class="wrap">
+      <div class="ed-footer-top">
+        <a class="ed-logo" href="#hero">Aman.</a>
+        <p style="font-size: 13px; color: var(--cream-soft); max-width: 340px;">
+          UI/UX &amp; product designer crafting meaningful digital experiences and scalable design systems.
+        </p>
+        <div class="ed-footer-links">
+          <a href="#hero">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About me</a>
+          <a href="#experience">Experiences</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="ed-footer-bottom">
+        <span>© 2026 Aman Kumar. All rights reserved.</span>
+        <button class="ed-top-btn" id="top" aria-label="Back to top">↑</button>
+      </div>
     </div>
   </footer>
 
-  
-
   <!-- Toast Notification -->
   <div id="toast" role="status" aria-live="polite">
-    <span class="toast-dot"></span>
-    <span id="toastMsg">✦ MOOD: STUDIO</span>
+    <span id="toastMsg">✦ Sent</span>
   </div>
 
-  <!-- Modular Scripts Architecture -->
-  <script src="js/theme.js?v=14.0"></script>
-  <script src="js/cursor.js?v=14.0"></script>
-  <script src="js/world.js?v=14.0"></script>
-  <script src="js/gallery.js?v=14.0"></script>
-  <script src="js/contact.js?v=14.0"></script>
-  <script src="js/app.js?v=23.0"></script>
+  <script src="js/contact.js?v=15.0"></script>
+  <script>
+    (function () {
+      // Reveal on scroll
+      const items = document.querySelectorAll('.rv');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        items.forEach((el) => io.observe(el));
+      } else {
+        items.forEach((el) => el.classList.add('in'));
+      }
+
+      // Mobile menu toggle
+      const burger = document.getElementById('burger');
+      const mobileLinks = document.querySelectorAll('#mobileMenu a');
+      if (burger) {
+        burger.addEventListener('click', () => document.body.classList.toggle('menu'));
+      }
+      mobileLinks.forEach((a) => {
+        a.addEventListener('click', () => document.body.classList.remove('menu'));
+      });
+
+      // Back to top
+      const topBtn = document.getElementById('top');
+      if (topBtn) {
+        topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+      }
+
+      // Top nav scrollspy active state
+      const navLinks = Array.from(document.querySelectorAll('.ed-nav-links a'));
+      const sectionIds = ['hero', 'contact'];
+
+      function setActiveNav(id) {
+        navLinks.forEach((link) => {
+          link.classList.toggle('on', link.getAttribute('href') === '#' + id);
+        });
+      }
+
+      function updateActiveNavOnScroll() {
+        const scrollY = window.pageYOffset || document.documentElement.scrollTop;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+
+        if (maxScroll > 0 && scrollY >= maxScroll - 80) {
+          setActiveNav('contact');
+          return;
+        }
+
+        let currentId = sectionIds[0];
+        for (let i = sectionIds.length - 1; i >= 0; i--) {
+          const sec = document.getElementById(sectionIds[i]);
+          if (sec && scrollY + 180 >= sec.offsetTop) {
+            currentId = sectionIds[i];
+            break;
+          }
+        }
+        setActiveNav(currentId);
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          const href = link.getAttribute('href') || '';
+          if (href.startsWith('#')) setActiveNav(href.slice(1));
+        });
+      });
+
+      window.addEventListener('scroll', updateActiveNavOnScroll, { passive: true });
+      updateActiveNavOnScroll();
+    })();
+  </script>
 </body>
 
 </html>

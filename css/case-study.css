@@ -1743,7 +1743,7 @@ body.case-study-urbancart {
   --acc-contrast: #FFFFFF;
 }
 
-/* Mobile Hardware Frame for Urban Cart */
+/* Pre-framed Mobile Mockups for Urban Cart (no extra CSS bezel/notch) */
 .cs-mockup-phone-wrap {
   display: flex;
   justify-content: center;
@@ -1753,51 +1753,29 @@ body.case-study-urbancart {
 
 .cs-mockup-phone {
   width: 100%;
-  max-width: 360px;
-  background: #111215;
-  border: 4px solid #2B2C33;
-  border-radius: 46px;
-  padding: 12px;
-  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.35), 0 0 50px -10px var(--acc-glow);
+  max-width: 340px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
   position: relative;
-  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+  transition: transform var(--transition-normal), filter var(--transition-normal);
   cursor: pointer;
 }
 
 .cs-mockup-phone:hover {
   transform: translateY(-5px);
-  box-shadow: 0 35px 80px -15px rgba(0, 0, 0, 0.45), 0 0 70px -5px var(--acc-glow);
 }
 
 .cs-phone-notch {
-  position: absolute;
-  top: 18px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 90px;
-  height: 22px;
-  background: #000000;
-  border-radius: 20px;
-  z-index: 10;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.cs-phone-notch::after {
-  content: '';
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #1a1a24;
-  margin-left: auto;
-  margin-right: 12px;
+  display: none;
 }
 
 .cs-phone-screen {
-  border-radius: 36px;
-  overflow: hidden;
-  background: #FFFFFF;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent;
   position: relative;
 }
 
@@ -1805,6 +1783,7 @@ body.case-study-urbancart {
   width: 100%;
   height: auto;
   display: block;
+  filter: drop-shadow(0 20px 42px rgba(0, 0, 0, 0.28));
   image-rendering: -webkit-optimize-contrast;
   image-rendering: crisp-edges;
 }
@@ -2039,20 +2018,22 @@ body.case-study-urbancart {
   top: calc(var(--nav-height, 72px) + 14px) !important;
   z-index: 95 !important;
   display: flex !important;
+  flex-wrap: wrap !important;
   align-items: center !important;
-  justify-content: flex-start !important;
+  justify-content: center !important;
   gap: 6px !important;
-  overflow-x: auto !important;
-  padding: 6px 14px !important;
+  overflow-x: visible !important;
+  padding: 8px 14px !important;
   margin: 0 auto 48px auto !important;
   background: var(--bg-card-solid, rgba(18, 18, 22, 0.92)) !important;
   backdrop-filter: blur(24px) !important;
   -webkit-backdrop-filter: blur(24px) !important;
   border: 1px solid var(--line-strong, rgba(255, 255, 255, 0.16)) !important;
-  border-radius: 9999px !important;
+  border-radius: 22px !important;
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45), 0 0 25px var(--acc-glow, rgba(212, 255, 0, 0.15)) !important;
-  width: fit-content !important;
-  max-width: calc(100vw - 32px) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
   scrollbar-width: none !important;
   transition: all var(--transition-normal) !important;
 }
@@ -2063,12 +2044,12 @@ body.case-study-urbancart {
 
 .cs-qlink {
   font-family: var(--mono) !important;
-  font-size: 11px !important;
-  letter-spacing: 0.08em !important;
+  font-size: 10.5px !important;
+  letter-spacing: 0.06em !important;
   text-transform: uppercase !important;
   color: var(--mut) !important;
   text-decoration: none !important;
-  padding: 8px 16px !important;
+  padding: 6px 11px !important;
   border-radius: 9999px !important;
   background: transparent !important;
   border: 1px solid transparent !important;
@@ -2218,9 +2199,9 @@ body.case-study-urbancart {
 }
 
 .cs-next-title {
-  font-family: var(--display, 'Syne', sans-serif);
+  font-family: var(--disp, 'Anton', Impact, sans-serif);
   font-size: clamp(1.8rem, 3.2vw, 2.6rem);
-  font-weight: 700;
+  font-weight: 400;
   color: var(--ink);
   line-height: 1.1;
   margin-bottom: 10px;

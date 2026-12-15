@@ -66,7 +66,7 @@
       title: 'Home & Seasonal Product Discovery',
       desc: 'Instead of sensory overload, the homepage prioritizes quick category pills, search bar prominence, and clean promotional cards that support discovery without drowning out product cards.',
       action: '✦ Zero Clutter · Priority Focus on Categories & Search',
-      img: 'assets/works/urbancart/home_screen.jpg',
+      img: 'assets/works/urbancart/home.png',
       alt: 'Urban Cart Home & Product Discovery Screen'
     },
     search: {
@@ -74,7 +74,7 @@
       title: 'High-Precision Search & Refinement',
       desc: 'Search treated as a primary interaction rather than a secondary utility. Rapid attribute filters for size, price, and in-stock availability close the gap between "I know what I want" and "I found it."',
       action: '✦ Direct Refinement · Rapid Attribute Narrowing',
-      img: 'assets/works/urbancart/home_screen.jpg',
+      img: 'assets/works/urbancart/search.png',
       alt: 'Urban Cart Search and Filtering System'
     },
     evaluate: {
@@ -82,7 +82,7 @@
       title: 'Decision-Critical Information Hierarchy',
       desc: 'Separates decision-critical data (ratings, real price, shipping speed, model options) from secondary description. Large sticky Add-to-Cart bar with direct quantity selector eliminates purchase hesitation.',
       action: '✦ Critical Clarity · Decision-First Layout',
-      img: 'assets/works/urbancart/product_detail.jpg',
+      img: 'assets/works/urbancart/details.png',
       alt: 'Urban Cart Product Details Screen'
     },
     checkout: {
@@ -90,16 +90,16 @@
       title: 'Zero-Surprise Cart & Order Summary',
       desc: 'Acts as a strict verification milestone before payment. Displays itemized prices, delivery charges, discounts, and final total upfront so users know exactly what they are paying for with zero surprise fees.',
       action: '✦ 100% Price Transparency · 4-Step Checkout Flow',
-      img: 'assets/works/urbancart/cart_screen.png',
+      img: 'assets/works/urbancart/Cart.png',
       alt: 'Urban Cart Transparent Cart Screen'
     },
     track: {
-      step: 'Stage 05 / Order Continuity & Conversational Care',
-      title: 'Real-Time Order Tracking & AI Assistant',
-      desc: 'Post-purchase continuity connecting order dispatch milestones with Maggy Lee conversational shopping assistant. Offers instant issue triage, package tracking, and automated discount vouchers.',
-      action: '✦ Customer Continuity · Conversational Care Assistant',
-      img: 'assets/works/urbancart/chat_voucher.png',
-      alt: 'Urban Cart Conversational Customer Care Screen'
+      step: 'Stage 05 / Order Continuity & Delivery Tracking',
+      title: 'Real-Time Order Tracking & Fulfillment',
+      desc: 'Post-purchase continuity connecting order confirmation, order history, and real-time delivery tracking with seamless product reviews.',
+      action: '✦ Customer Continuity · Delivery & Review Flow',
+      img: 'assets/works/urbancart/Delivered.png',
+      alt: 'Urban Cart Delivered Order Tracking Screen'
     }
   };
 

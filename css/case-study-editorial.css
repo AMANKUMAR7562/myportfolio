@@ -1,0 +1,276 @@
+/* ==========================================================================
+   CASE STUDY EDITORIAL OVERRIDE (nexus.html & urban-cart.html)
+   Unifies case study pages with the Oxblood (#5A1311), Crimson (#A9271F),
+   Cream (#F6F0E8), Peach (#F7D9B8) + Anton / Yellowtail / Poppins system.
+   ========================================================================== */
+
+:root {
+  --disp: 'Anton', Impact, sans-serif !important;
+  --serif: 'Yellowtail', cursive !important;
+  --body: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  --mono: 'Poppins', sans-serif !important;
+}
+
+body.case-study-page {
+  --bg: #5A1311 !important;
+  --bg-subtle: #410B09 !important;
+  --bg-card: rgba(246, 240, 232, 0.06) !important;
+  --bg-card-hover: rgba(246, 240, 232, 0.11) !important;
+  --bg-card-solid: #410B09 !important;
+  --ink: #F6F0E8 !important;
+  --ink-secondary: rgba(246, 240, 232, 0.84) !important;
+  --mut: rgba(246, 240, 232, 0.7) !important;
+  --mut-light: rgba(246, 240, 232, 0.45) !important;
+  --line: rgba(246, 240, 232, 0.15) !important;
+  --line-strong: rgba(246, 240, 232, 0.28) !important;
+  --line-crisp: rgba(246, 240, 232, 0.42) !important;
+
+  --acc: #F7D9B8 !important;
+  --acc-hover: #F6F0E8 !important;
+  --acc-glow: rgba(169, 39, 31, 0.32) !important;
+  --acc-rgb: 247, 217, 184 !important;
+  --acc-contrast: #5A1311 !important;
+
+  --badge-bg: rgba(246, 240, 232, 0.08) !important;
+  --badge-border: rgba(246, 240, 232, 0.2) !important;
+  --thumb-bg: #410B09 !important;
+
+  --disp: 'Anton', Impact, sans-serif !important;
+  --serif: 'Yellowtail', cursive !important;
+  --body: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  --mono: 'Poppins', monospace !important;
+
+  background-color: #5A1311 !important;
+  background-image: linear-gradient(180deg, #A9271F 0%, #7C1914 420px, #5A1311 760px) !important;
+  background-repeat: no-repeat !important;
+  background-size: 100% 760px !important;
+  color: #F6F0E8 !important;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  cursor: auto !important;
+}
+
+body.case-study-page * {
+  cursor: auto;
+}
+
+body.case-study-page a,
+body.case-study-page button,
+body.case-study-page .cs-mockup-frame,
+body.case-study-page .cs-mockup-phone {
+  cursor: pointer !important;
+}
+
+/* Hide legacy CAD cursor & progress bar override */
+.cur-dot,
+.cur-ring {
+  display: none !important;
+}
+
+#csProgressBar {
+  background: var(--peach, #F7D9B8) !important;
+  box-shadow: 0 0 10px rgba(247, 217, 184, 0.45) !important;
+}
+
+/* Hero Typography & Spacing */
+.cs-hero {
+  padding-top: 128px !important;
+}
+
+.cs-hero-title {
+  font-family: var(--disp) !important;
+  font-weight: 400 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  color: #FFFFFF !important;
+}
+
+.cs-hero-title em {
+  font-family: var(--serif) !important;
+  font-style: normal !important;
+  color: var(--peach, #F7D9B8) !important;
+  text-transform: none !important;
+  font-weight: 400 !important;
+}
+
+.cs-stitle {
+  font-family: var(--disp) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.8px !important;
+  color: var(--cream, #F6F0E8) !important;
+}
+
+.cs-stitle em {
+  font-family: var(--serif) !important;
+  font-style: normal !important;
+  color: var(--peach, #F7D9B8) !important;
+  text-transform: none !important;
+  font-weight: 400 !important;
+}
+
+/* Enforce Poppins across all body, label, pill, quote, and card text */
+body.case-study-page p,
+body.case-study-page li,
+body.case-study-page span,
+body.case-study-page a,
+body.case-study-page button,
+body.case-study-page input,
+body.case-study-page select,
+body.case-study-page textarea,
+.cs-badge-pill,
+.cs-slabel,
+.cs-meta-label,
+.cs-meta-val,
+.cs-hero-desc,
+.cs-sdesc,
+.cs-qlink,
+.cs-suite-tab,
+.cs-loop-tab-btn,
+.cs-proc-name,
+.cs-proc-desc,
+.cs-persona-name,
+.cs-persona-role,
+.cs-stat-lbl,
+.cs-next-sub,
+.cs-next-desc,
+.cs-back-link,
+.cs-phone-caption-box h4,
+.cs-phone-caption-box p,
+.cs-closing-card h3,
+.cs-closing-card h4,
+.cs-closing-card p {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* Enforce Anton (weight 400) on all display headings and big metrics */
+.cs-next-title,
+.cs-stat-val,
+.cs-lb-title,
+.cs-panel-box h3,
+.cs-sub-h {
+  font-family: 'Anton', Impact, sans-serif !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.8px !important;
+  text-transform: uppercase !important;
+}
+
+/* Bento Metadata & Cards */
+.cs-meta-bento,
+.cs-panel-box,
+.cs-proc-card,
+.cs-focus-card,
+.cs-persona-card,
+.cs-stat-card,
+.cs-token-card,
+.cs-arch-node {
+  background: rgba(246, 240, 232, 0.06) !important;
+  border-color: rgba(246, 240, 232, 0.16) !important;
+  color: #F6F0E8 !important;
+}
+
+.cs-meta-val,
+.cs-proc-name,
+.cs-persona-name,
+.cs-stat-val {
+  color: #F6F0E8 !important;
+}
+
+/* Quick Nav Sticky Pill */
+.cs-quick-nav {
+  background: rgba(58, 10, 9, 0.84) !important;
+  border: 1px solid rgba(246, 240, 232, 0.18) !important;
+  box-shadow: 0 14px 36px rgba(25, 3, 2, 0.38) !important;
+}
+
+.cs-qlink {
+  color: rgba(246, 240, 232, 0.78) !important;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+
+.cs-qlink:hover {
+  color: #FFFFFF !important;
+  background: rgba(246, 240, 232, 0.1) !important;
+}
+
+.cs-qlink.active {
+  background: #F6F0E8 !important;
+  color: #5A1311 !important;
+  border-color: #F6F0E8 !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+}
+
+/* Interactive Suite Tabs & Loop Buttons */
+.cs-suite-tab,
+.cs-loop-tab-btn {
+  background: rgba(246, 240, 232, 0.07) !important;
+  border: 1px solid rgba(246, 240, 232, 0.16) !important;
+  color: rgba(246, 240, 232, 0.8) !important;
+}
+
+.cs-suite-tab.active,
+.cs-loop-tab-btn.active {
+  background: #F6F0E8 !important;
+  color: #5A1311 !important;
+  border-color: #F6F0E8 !important;
+  font-weight: 600 !important;
+}
+
+/* Mockup Frames */
+.cs-mockup-frame {
+  background: #410B09 !important;
+  border-color: rgba(246, 240, 232, 0.18) !important;
+}
+
+.cs-inspect-zoom-btn {
+  background: #F6F0E8 !important;
+  color: #5A1311 !important;
+  border: none !important;
+  font-weight: 600 !important;
+}
+
+/* Closing Mantra & Next Project Cards */
+.cs-closing-card {
+  background: #F6F0E8 !important;
+  color: #3D0B09 !important;
+  border: none !important;
+  border-radius: 24px !important;
+}
+
+.cs-closing-card h3,
+.cs-closing-card p {
+  color: #3D0B09 !important;
+}
+
+.cs-closing-card .cs-slabel,
+.cs-closing-card p[style*="var(--acc)"] {
+  color: #A9271F !important;
+}
+
+.cs-next-project-card {
+  background: #A9271F !important;
+  border: none !important;
+  border-radius: 24px !important;
+  color: #F6F0E8 !important;
+}
+
+.cs-next-project-card .cs-next-title,
+.cs-next-project-card .cs-next-desc {
+  color: #F6F0E8 !important;
+}
+
+.cs-next-project-card .cs-next-btn {
+  background: #F6F0E8 !important;
+  color: #5A1311 !important;
+  border-radius: 999px !important;
+  padding: 12px 22px !important;
+}
+
+.cs-footer-bar {
+  border-top: 1px solid rgba(246, 240, 232, 0.16) !important;
+}
+
+/* Lightbox */
+.cs-lightbox {
+  background: rgba(36, 5, 4, 0.95) !important;
+}

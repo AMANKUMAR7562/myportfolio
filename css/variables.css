@@ -39,11 +39,11 @@
   --card-shadow-hover: 0 20px 50px rgba(17, 18, 21, 0.12);
   --thumb-bg: #EAE6DC;
 
-  /* Typography Stacks — Portavia Framer Standard */
-  --disp: 'Antonio', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --serif: 'Instrument Serif', Georgia, serif;
-  --body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --mono: 'Inter', monospace;
+  /* Typography Stacks — Unified Editorial Standard: Anton, Yellowtail & Poppins */
+  --disp: 'Anton', Impact, sans-serif;
+  --serif: 'Yellowtail', cursive;
+  --body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'Poppins', sans-serif;
 
   /* Motion & Easing */
   --ease: cubic-bezier(0.16, 1, 0.3, 1);

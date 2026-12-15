@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5A1311" />
+
+  <title>Contact — Aman Kumar | Let's Work Together</title>
+  <meta name="description"
+    content="Get in touch with Aman Kumar for UI/UX design, product redesigns, design systems, and full-time or contract opportunities." />
+
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23A9271F'>✦</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&family=Yellowtail&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/editorial.css?v=4.0" />
+</head>
+
+<body>
+
+  <!-- Floating Pill Navigation -->
+  <header class="ed-nav-wrap">
+    <nav class="ed-nav" aria-label="Main Navigation">
+      <a class="ed-logo" href="index.html">Aman.</a>
+
+      <ul class="ed-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="on">Contact</a></li>
+      </ul>
+
+      <div class="ed-nav-actions">
+        <a class="ed-nav-cta" href="#send-message">Let's talk</a>
+        <button class="ed-burger" id="burger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="ed-mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About me</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ============================================================
+         01. HERO ("Say HELLO")
+         ============================================================ -->
+    <section class="ed-srv-hero">
+      <div class="wrap">
+        <span class="ed-script ed-sec-script rv">Say</span>
+        <h1 class="ed-disp ed-srv-hero-title rv" style="--d:60ms">HELLO</h1>
+
+        <div class="ed-srv-hero-split">
+          <div class="rv" style="--d:120ms">
+            <p class="ed-sec-lead" style="font-size: 16px; max-width: 460px;">
+              Have a project in mind, a question, or just want to say hi? I would love to hear from you.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a class="ed-pill-btn ed-pill-btn--cream" href="mailto:akpadkill@gmail.com">akpadkill@gmail.com</a>
+              <a class="ed-pill-btn ed-pill-btn--outline" href="tel:+918851284569">+91 88512 84569</a>
+            </div>
+          </div>
+
+          <div class="ed-srv-hero-photo rv" style="--d:180ms">
+            <img src="assets/images/aman.png" alt="Aman Kumar — UI/UX &amp; Product Designer" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         02. SEND A MESSAGE (CREAM CARD FORM)
+         ============================================================ -->
+    <section class="ed-offer-sec" id="send-message">
+      <div class="wrap">
+        <div class="ed-cream-card rv">
+          <span class="ed-script ed-script--crimson ed-sec-script">Send a</span>
+          <h2 class="ed-disp" style="font-size: clamp(2.8rem, 5vw, 4.2rem); color: var(--crimson);">MESSAGE</h2>
+
+          <form id="contactForm" class="ed-msg-form" novalidate>
+            <div class="ed-msg-row">
+              <div class="ed-msg-field">
+                <label class="ed-msg-label" for="formName">Your name</label>
+                <input class="ed-msg-input" type="text" id="formName" name="name" placeholder="Alex Mercer" required />
+              </div>
+              <div class="ed-msg-field">
+                <label class="ed-msg-label" for="formEmail">Email address</label>
+                <input class="ed-msg-input" type="email" id="formEmail" name="email" placeholder="alex@company.com" required />
+              </div>
+            </div>
+
+            <div class="ed-msg-field">
+              <label class="ed-msg-label" for="formService">What do you need?</label>
+              <select class="ed-msg-input" id="formService" name="service">
+                <option value="Enterprise UI/UX Design System">UI/UX &amp; Design Systems</option>
+                <option value="Interactive Product Design &amp; Prototyping">Product Design &amp; Prototyping</option>
+                <option value="Brand Identity &amp; High-CTR Media">Brand Identity &amp; Visual Media</option>
+                <option value="Full-Time / Contract Role">Full-Time / Contract Role</option>
+                <option value="Other Exploration">Other Exploration</option>
+              </select>
+            </div>
+
+            <div class="ed-msg-field">
+              <label class="ed-msg-label" for="formMessage">Your message</label>
+              <textarea class="ed-msg-input" id="formMessage" name="message"
+                placeholder="Tell me about your project, goals and timeline..." required></textarea>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-top:4px;">
+              <button type="submit" id="contactSubmitBtn" class="ed-pill-btn ed-pill-btn--crimson">
+                <span>Send message</span>
+              </button>
+              <div id="contactStatusMsg" class="form-status" style="color: var(--crimson);"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         03. WHAT HAPPENS NEXT
+         ============================================================ -->
+    <section class="ed-num-sec">
+      <div class="wrap">
+        <span class="ed-script ed-sec-script rv">What happens</span>
+        <h2 class="ed-disp ed-sec-title rv" style="--d:60ms">NEXT</h2>
+
+        <div class="ed-next-grid">
+          <article class="ed-num-card rv" style="--d:80ms">
+            <div class="ed-num-val">01</div>
+            <div class="ed-num-lbl">I reply within 24h</div>
+            <p class="ed-num-desc">You get a personal reply with a few questions to understand your project or role.</p>
+          </article>
+
+          <article class="ed-num-card rv" style="--d:140ms">
+            <div class="ed-num-val">02</div>
+            <div class="ed-num-lbl">Quick alignment call</div>
+            <p class="ed-num-desc">We hop on a short 20-minute call to align on goals, users, and timeline.</p>
+          </article>
+
+          <article class="ed-num-card rv" style="--d:200ms">
+            <div class="ed-num-val">03</div>
+            <div class="ed-num-lbl">Scope &amp; kickoff</div>
+            <p class="ed-num-desc">You receive a clear plan, deliverables breakdown, and we start building.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         04. GOOD TO KNOW (CREAM CARD FAQ)
+         ============================================================ -->
+    <section class="ed-offer-sec">
+      <div class="wrap">
+        <div class="ed-cream-card rv">
+          <span class="ed-script ed-script--crimson ed-sec-script">Good to</span>
+          <h2 class="ed-disp" style="font-size: clamp(2.8rem, 5vw, 4.2rem); color: var(--crimson);">KNOW</h2>
+
+          <div class="ed-faq-cream-grid">
+            <div class="ed-faq-cream-item">
+              <h3>How long does a project take?</h3>
+              <p>Most projects take 2–6 weeks depending on scope. You get a clear timeline before we start.</p>
+            </div>
+            <div class="ed-faq-cream-item">
+              <h3>Do you work remotely worldwide?</h3>
+              <p>Yes — I'm based in New Delhi, IN and collaborate seamlessly with remote teams across time zones.</p>
+            </div>
+            <div class="ed-faq-cream-item">
+              <h3>What do you need to get started?</h3>
+              <p>Just a brief overview of what you're building, your goals, and your target timeline.</p>
+            </div>
+            <div class="ed-faq-cream-item">
+              <h3>Are you open to full-time roles?</h3>
+              <p>Yes — I'm available for both full-time UI/UX or Product Designer roles and focused design contracts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         05. LET'S CONNECT / THANK YOU CARD
+         ============================================================ -->
+    <section class="ed-connect-sec">
+      <div class="wrap">
+        <div class="ed-connect-card rv">
+          <div class="ed-connect-left">
+            <span class="ed-script ed-sec-script">Let's Connect</span>
+            <h2 class="ed-disp ed-connect-title">THANK YOU</h2>
+            <p class="ed-connect-sub">Let's create something meaningful together.</p>
+
+            <div class="ed-connect-pills">
+              <a class="ed-pill-btn ed-pill-btn--cream" href="tel:+918851284569">+91 88512 84569</a>
+              <a class="ed-pill-btn ed-pill-btn--cream" href="mailto:akpadkill@gmail.com">akpadkill@gmail.com</a>
+              <a class="ed-pill-btn ed-pill-btn--outline" href="https://linkedin.com/in/aman7562" target="_blank"
+                rel="noopener">LinkedIn ↗</a>
+              <a class="ed-pill-btn ed-pill-btn--outline" href="https://github.com/AMANKUMAR7562" target="_blank"
+                rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+
+          <div class="ed-connect-portrait">
+            <img src="assets/images/aman-avatar.png" alt="Aman Kumar" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="ed-footer">
+    <div class="wrap">
+      <div class="ed-footer-top">
+        <a class="ed-logo" href="index.html">Aman.</a>
+        <p style="font-size: 13px; color: var(--cream-soft); max-width: 340px;">
+          UI/UX &amp; product designer crafting meaningful digital experiences and scalable design systems.
+        </p>
+        <div class="ed-footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About me</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="ed-footer-bottom">
+        <span>© 2026 Aman Kumar. All rights reserved.</span>
+        <button class="ed-top-btn" id="top" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite">
+    <span id="toastMsg">✦ Sent</span>
+  </div>
+
+  <script src="js/contact.js?v=16.0"></script>
+  <script>
+    (function () {
+      const items = document.querySelectorAll('.rv');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        items.forEach((el) => io.observe(el));
+      } else {
+        items.forEach((el) => el.classList.add('in'));
+      }
+
+      const burger = document.getElementById('burger');
+      const mobileLinks = document.querySelectorAll('#mobileMenu a');
+      if (burger) burger.addEventListener('click', () => document.body.classList.toggle('menu'));
+      mobileLinks.forEach((a) => a.addEventListener('click', () => document.body.classList.remove('menu')));
+
+      const topBtn = document.getElementById('top');
+      if (topBtn) topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    })();
+  </script>
+</body>
+
+</html>

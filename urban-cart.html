@@ -12,32 +12,18 @@
   <link rel="icon"
     href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%235B51D8'>✦</text></svg>" />
 
-  <!-- Typography & Fonts (Exact Match with Portfolio) -->
+  <!-- Editorial Typography: Anton, Yellowtail, Poppins -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet" />
   <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&family=Yellowtail&display=swap"
     rel="stylesheet" />
 
-  <!-- Cache Invalidation -->
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
-
-  <script>
-    (function () {
-      try {
-        if (localStorage.getItem('aman-portfolio-theme') === 'acid') {
-          localStorage.setItem('aman-portfolio-theme', 'cream');
-        }
-      } catch (e) { }
-    })();
-  </script>
-
-  <!-- Modular Stylesheet System -->
+  <!-- Modular Stylesheet System + Editorial Theme Override -->
   <link rel="stylesheet" href="css/style.css?v=14.0" />
   <link rel="stylesheet" href="css/case-study.css?v=2.0" />
+  <link rel="stylesheet" href="css/editorial.css?v=4.0" />
+  <link rel="stylesheet" href="css/case-study-editorial.css?v=1.0" />
 </head>
 
 <body class="case-study-page case-study-urbancart">
@@ -49,46 +35,36 @@
   <div class="cur-dot" id="curDot" aria-hidden="true"></div>
   <div class="cur-ring" id="curRing" aria-hidden="true"><span>VIEW</span></div>
 
-  <!-- Navigation Bar with Integrated Theme Switcher (Unified with Portfolio) -->
-  <nav class="cs-nav" id="csNav">
-    <div class="cs-nav-left">
-      <a class="n-logo" href="index.html" aria-label="Aman Kumar Portfolio">
-        <div class="logo-mark">
-          <svg class="logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 3"
-              opacity="0.6" />
-            <path class="logo-spark" d="M12 4L13.5 10.5L20 12L13.5 13.5L12 20L10.5 13.5L4 12L10.5 10.5L12 4Z"
-              fill="var(--acc)" />
-          </svg>
-        </div>
-        <div class="logo-text">
-          <span class="logo-name">Aman Kumar</span>
-          <span class="logo-role">Product Designer</span>
-        </div>
-      </a>
-      <div class="cs-sub-breadcrumbs">
-        <span>Selected Works</span> / <span>Case Study 04</span> / <b>Urban Cart UI Redesign</b>
+  <!-- Floating Pill Navigation -->
+  <header class="ed-nav-wrap">
+    <nav class="ed-nav" aria-label="Main Navigation">
+      <a class="ed-logo" href="index.html">Aman.</a>
+
+      <ul class="ed-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="projects.html" class="on">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="ed-nav-actions">
+        <a class="ed-nav-cta" href="contact.html">Let's talk</a>
+        <button class="ed-burger" id="burger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-    </div>
+    </nav>
+  </header>
 
-    <div class="cs-nav-right">
-      <a href="index.html#work" class="cs-back-link">
-        <span>← All Works</span>
-      </a>
-
-      <!-- Theme / Mood Selector -->
-      <div class="theme-switch-pill" role="radiogroup" aria-label="Theme Mood Switcher">
-        <button class="theme-opt-btn active" data-theme-set="cream" aria-label="Studio Cream Theme">☼ Studio</button>
-        <button class="theme-opt-btn" data-theme-set="obsidian" aria-label="Obsidian Dark Theme">☾ Dark</button>
-        <button class="theme-opt-btn" data-theme-set="spectrum" aria-label="Spectrum Rainbow Mode">🌈 Spectrum</button>
-      </div>
-
-      <a href="index.html#contact" class="cs-back-link cs-contact-pill"
-        style="color:var(--acc-contrast); background:var(--acc); border-color:var(--acc); font-weight:600;">
-        <span>Get in Touch ↗</span>
-      </a>
-    </div>
-  </nav>
+  <!-- Mobile Navigation Drawer -->
+  <div class="ed-mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About me</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
 
   <!-- ========================================================
        MAIN CASE STUDY CONTAINER
@@ -98,7 +74,7 @@
     <!-- HERO SECTION -->
     <header class="cs-hero">
       <div class="cs-badge-pill">
-        <span>ACADEMIC UI REDESIGN · IXD 801 / IXD 802</span>
+        <span>MOBILE E-COMMERCE UI REDESIGN · FIGMA</span>
       </div>
 
       <h1 class="cs-hero-title">
@@ -112,14 +88,10 @@
       </p>
 
       <!-- Bento Metadata Matrix -->
-      <div class="cs-meta-bento">
+      <div class="cs-meta-bento" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
         <div class="cs-meta-cell">
           <span class="cs-meta-label">ROLE</span>
           <span class="cs-meta-val">UI Design · Visual Systems · Mobile Interface</span>
-        </div>
-        <div class="cs-meta-cell">
-          <span class="cs-meta-label">ACADEMIC CONTEXT</span>
-          <span class="cs-meta-val">IXD 801 · IXD 802</span>
         </div>
         <div class="cs-meta-cell">
           <span class="cs-meta-label">TOOLS &amp; METHOD</span>
@@ -136,8 +108,8 @@
         <div class="cs-mockup-phone" data-title="Urban Cart — Mobile UI Home &amp; Discovery Interface">
           <div class="cs-phone-notch"></div>
           <div class="cs-phone-screen">
-            <img src="assets/works/urbancart/home_screen.jpg"
-              alt="Urban Cart Mobile UI Home &amp; Discovery Interface with Search, Categories, and Trending Products" />
+            <img src="assets/works/urbancart/home.png"
+              alt="Urban Cart Mobile UI Home &amp; Discovery Interface" />
           </div>
           <div class="cs-inspect-zoom-btn">
             <span>⚲ Click to Inspect Fullscreen</span>
@@ -526,8 +498,8 @@
               <div class="cs-mockup-phone" data-title="Urban Cart — Home &amp; Discovery Screen">
                 <div class="cs-phone-notch"></div>
                 <div class="cs-phone-screen">
-                  <img src="assets/works/urbancart/home_screen.jpg"
-                    alt="Urban Cart Mobile Home Discovery Screen with Categories and Trending Products" />
+                  <img src="assets/works/urbancart/home.png"
+                    alt="Urban Cart Mobile Home Discovery Screen" />
                 </div>
                 <div class="cs-inspect-zoom-btn">⚲ Inspect Screen</div>
               </div>
@@ -545,8 +517,8 @@
               <div class="cs-mockup-phone" data-title="Urban Cart — Product Evaluation &amp; Detail Screen">
                 <div class="cs-phone-notch"></div>
                 <div class="cs-phone-screen">
-                  <img src="assets/works/urbancart/product_detail.jpg"
-                    alt="Urban Cart Product Details Screen for Apple AirPods Pro $333 with Ratings and Add to Cart" />
+                  <img src="assets/works/urbancart/details.png"
+                    alt="Urban Cart Product Details Screen" />
                 </div>
                 <div class="cs-inspect-zoom-btn">⚲ Inspect Screen</div>
               </div>
@@ -569,8 +541,8 @@
               <div class="cs-mockup-phone" data-title="Urban Cart — Transparent Cart &amp; Order Summary">
                 <div class="cs-phone-notch"></div>
                 <div class="cs-phone-screen">
-                  <img src="assets/works/urbancart/cart_screen.png"
-                    alt="Urban Cart Cart Screen with Rolex Watch, Apple AirPods, Puma Hoodie, and Transparent Order Summary" />
+                  <img src="assets/works/urbancart/Cart.png"
+                    alt="Urban Cart Cart Screen &amp; Order Summary" />
                 </div>
                 <div class="cs-inspect-zoom-btn">⚲ Inspect Screen</div>
               </div>
@@ -618,56 +590,56 @@
         <!-- PANE 03: Post-Purchase Care & Support -->
         <div class="cs-suite-pane" id="suite-mod3">
           <div class="cs-phones-showcase">
-            <!-- Phone 1: Chat Voucher Screen -->
+            <!-- Phone 1: Payment Success Screen -->
             <div>
-              <div class="cs-mockup-phone" data-title="Urban Cart — Conversational Assistant Maggy Lee with 15% Voucher">
+              <div class="cs-mockup-phone" data-title="Urban Cart — Order Confirmation &amp; Payment Success">
                 <div class="cs-phone-notch"></div>
                 <div class="cs-phone-screen">
-                  <img src="assets/works/urbancart/chat_voucher.png"
-                    alt="Urban Cart Customer Care Assistant Maggy Lee issuing 15% discount voucher" />
+                  <img src="assets/works/urbancart/Success Payment.png"
+                    alt="Urban Cart Payment Success &amp; Order Confirmation Screen" />
                 </div>
                 <div class="cs-inspect-zoom-btn">⚲ Inspect Screen</div>
               </div>
               <div class="cs-phone-caption-box">
-                <h4>Voucher &amp; Compensation</h4>
+                <h4>Instant Payment Confirmation</h4>
                 <p>
-                  Assistant resolves delivery delays proactively and delivers an instant 15% off voucher ticket with a single-tap "Collect" action.
+                  Clear confirmation feedback immediately after checkout with direct access to order tracking and receipt details.
                 </p>
               </div>
             </div>
 
-            <!-- Phone 2: Chat Order Issues -->
+            <!-- Phone 2: Order History -->
             <div>
-              <div class="cs-mockup-phone" data-title="Urban Cart — Order #92287157 Triage Interaction">
+              <div class="cs-mockup-phone" data-title="Urban Cart — Order History Overview">
                 <div class="cs-phone-notch"></div>
                 <div class="cs-phone-screen">
-                  <img src="assets/works/urbancart/chat_order_issues_1.png"
-                    alt="Urban Cart Customer Care chat detailing Order #92287157 with 3 items shipped" />
+                  <img src="assets/works/urbancart/order histroy.png"
+                    alt="Urban Cart Order History Screen" />
                 </div>
                 <div class="cs-inspect-zoom-btn">⚲ Inspect Screen</div>
               </div>
               <div class="cs-phone-caption-box">
-                <h4>Contextual Order Triage</h4>
+                <h4>Structured Order History</h4>
                 <p>
-                  Conversational assistant embeds the live Order #92287157 card directly within chat bubbles for seamless order verification.
+                  Chronological order cards with status badges, item previews, and quick actions to review or reorder.
                 </p>
               </div>
             </div>
 
-            <!-- Phone 3: Agent Connection State -->
+            <!-- Phone 3: Delivered & Tracking State -->
             <div>
-              <div class="cs-mockup-phone" data-title="Urban Cart — Live Agent Routing State">
+              <div class="cs-mockup-phone" data-title="Urban Cart — Delivery Tracking &amp; Fulfillment">
                 <div class="cs-phone-notch"></div>
                 <div class="cs-phone-screen">
-                  <img src="assets/works/urbancart/chat_order_issues_2.png"
-                    alt="Urban Cart Customer Care screen showing connecting to a human agent state" />
+                  <img src="assets/works/urbancart/Delivered.png"
+                    alt="Urban Cart Delivered Order Tracking Screen" />
                 </div>
                 <div class="cs-inspect-zoom-btn">⚲ Inspect Screen</div>
               </div>
               <div class="cs-phone-caption-box">
-                <h4>Escalation Continuity</h4>
+                <h4>Delivery &amp; Fulfillment Clarity</h4>
                 <p>
-                  Smooth handoff between automated bot resolution and live human agent without forcing the user to repeat their issue.
+                  Transparent post-purchase tracking from dispatch to doorstep delivery, followed by one-tap product reviews.
                 </p>
               </div>
             </div>
@@ -818,7 +790,7 @@
           <div class="cs-mockup-phone" style="margin:0 auto; max-width:320px;">
             <div class="cs-phone-notch"></div>
             <div class="cs-phone-screen">
-              <img id="loopStepImg" src="assets/works/urbancart/home_screen.jpg"
+              <img id="loopStepImg" src="assets/works/urbancart/home.png"
                 alt="Urban Cart Home &amp; Product Discovery Screen" />
             </div>
           </div>
@@ -999,7 +971,7 @@
 
     <!-- Next Case Study Footer Bar -->
     <footer class="cs-footer-bar">
-      <a href="index.html" class="cs-next-link">
+      <a href="projects.html" class="cs-next-link">
         <div class="cs-next-sub">Return to Portfolio</div>
         <div class="cs-next-title">← View All Selected Works</div>
       </a>
@@ -1046,10 +1018,15 @@
     </div>
   </div>
 
-  <!-- Scripts: Unified with Aman Kumar Architecture -->
-  <script src="js/theme.js?v=2.0"></script>
-  <script src="js/cursor.js?v=2.0"></script>
   <script src="js/urban-cart.js?v=1.0"></script>
+  <script>
+    (function () {
+      const burger = document.getElementById('burger');
+      const mobileLinks = document.querySelectorAll('#mobileMenu a');
+      if (burger) burger.addEventListener('click', () => document.body.classList.toggle('menu'));
+      mobileLinks.forEach((a) => a.addEventListener('click', () => document.body.classList.remove('menu')));
+    })();
+  </script>
 </body>
 
 </html>
