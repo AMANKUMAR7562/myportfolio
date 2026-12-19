@@ -27,7 +27,9 @@
   --max-w: 1120px;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -79,6 +81,7 @@ button {
   transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
   transition-delay: var(--d, 0ms);
 }
+
 .rv.in {
   opacity: 1;
   transform: translateY(0);
@@ -101,8 +104,8 @@ button {
   font-family: var(--font-disp);
   font-weight: 400;
   text-transform: uppercase;
-  line-height: 0.94;
-  letter-spacing: 1px;
+  line-height: 0.96;
+  letter-spacing: 0.03em;
 }
 
 /* Pill Buttons */
@@ -121,6 +124,7 @@ button {
   background: var(--cream);
   color: var(--oxblood);
 }
+
 .ed-pill-btn--cream:hover {
   background: #FFFFFF;
   transform: translateY(-2px);
@@ -132,6 +136,7 @@ button {
   color: var(--cream);
   border: 1px solid rgba(246, 240, 232, 0.28);
 }
+
 .ed-pill-btn--outline:hover {
   background: rgba(246, 240, 232, 0.16);
   transform: translateY(-2px);
@@ -141,6 +146,7 @@ button {
   background: var(--crimson);
   color: var(--cream);
 }
+
 .ed-pill-btn--crimson:hover {
   background: var(--crimson-hover);
   transform: translateY(-2px);
@@ -228,6 +234,7 @@ button {
   white-space: nowrap;
   transition: transform 0.2s var(--ease), background 0.2s ease;
 }
+
 .ed-nav-cta:hover {
   background: #FFFFFF;
   transform: scale(1.03);
@@ -239,6 +246,7 @@ button {
   gap: 4px;
   padding: 8px;
 }
+
 .ed-burger span {
   width: 18px;
   height: 2px;
@@ -263,16 +271,19 @@ button {
   pointer-events: none;
   transition: opacity 0.3s ease;
 }
+
 body.menu .ed-mobile-menu {
   opacity: 1;
   pointer-events: auto;
 }
+
 .ed-mobile-menu a {
   font-family: var(--font-disp);
   font-size: 2.2rem;
   letter-spacing: 1px;
   color: var(--cream);
 }
+
 .ed-mobile-menu a:hover {
   color: var(--peach);
 }
@@ -477,6 +488,7 @@ body.menu .ed-mobile-menu {
   position: relative;
   padding-left: 14px;
 }
+
 .ed-expertise-list li::before {
   content: '•';
   position: absolute;
@@ -537,6 +549,7 @@ body.menu .ed-mobile-menu {
   border: 1px solid var(--cream-line);
   transition: background 0.25s ease, border-color 0.25s ease;
 }
+
 .ed-exp-item:hover {
   background: rgba(246, 240, 232, 0.09);
   border-color: rgba(247, 217, 184, 0.35);
@@ -726,6 +739,7 @@ body.menu .ed-mobile-menu {
 .ed-polaroid-stack:hover .ed-polaroid--back {
   transform: translate(-74px, -28px) rotate(-10deg);
 }
+
 .ed-polaroid-stack:hover .ed-polaroid--front {
   transform: translate(66px, 26px) rotate(5deg);
 }
@@ -1126,9 +1140,11 @@ body.menu .ed-mobile-menu {
   outline: none;
   transition: border-color 0.2s ease, background 0.2s ease;
 }
+
 .ed-input::placeholder {
   color: rgba(246, 240, 232, 0.6);
 }
+
 .ed-input:focus {
   border-color: var(--cream);
   background: rgba(246, 240, 232, 0.16);
@@ -1184,6 +1200,7 @@ textarea.ed-input {
   font-size: 13px;
   color: var(--cream-soft);
 }
+
 .ed-footer-links a:hover {
   color: var(--cream);
 }
@@ -1199,8 +1216,8 @@ textarea.ed-input {
 }
 
 .ed-top-btn {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   background: var(--cream);
   color: var(--oxblood);
@@ -1210,6 +1227,7 @@ textarea.ed-input {
   justify-content: center;
   transition: transform 0.25s var(--ease);
 }
+
 .ed-top-btn:hover {
   transform: translateY(-3px);
 }
@@ -1223,6 +1241,7 @@ textarea.ed-input {
   z-index: 200;
   background: rgba(36, 5, 4, 0.94);
   backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1231,27 +1250,34 @@ textarea.ed-input {
   pointer-events: none;
   transition: opacity 0.25s ease;
 }
+
 .lightbox.active,
 .lightbox.open {
   opacity: 1;
   pointer-events: auto;
 }
-.lb-top, .lb-bottom {
+
+.lb-top,
+.lb-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
 }
+
 .lb-title-wrap h3 {
   font-family: var(--font-disp);
   font-size: 1.5rem;
   letter-spacing: 0.5px;
 }
+
 .lb-title-wrap p {
   font-size: 13px;
   color: var(--cream-soft);
 }
-.lb-close, .lb-nav-btn {
+
+.lb-close,
+.lb-nav-btn {
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -1263,10 +1289,13 @@ textarea.ed-input {
   justify-content: center;
   transition: background 0.2s ease;
 }
-.lb-close:hover, .lb-nav-btn:hover {
+
+.lb-close:hover,
+.lb-nav-btn:hover {
   background: var(--cream);
   color: var(--oxblood);
 }
+
 .lb-body {
   display: flex;
   align-items: center;
@@ -1276,6 +1305,7 @@ textarea.ed-input {
   min-height: 0;
   padding: 18px 0;
 }
+
 .lb-img-wrap {
   flex: 1;
   display: flex;
@@ -1283,12 +1313,14 @@ textarea.ed-input {
   align-items: center;
   max-height: 72vh;
 }
+
 .lb-img-wrap img {
   max-height: 70vh;
   max-width: 100%;
   border-radius: 12px;
   object-fit: contain;
 }
+
 .lb-bottom {
   font-size: 12.5px;
   color: var(--cream-soft);
@@ -1311,6 +1343,7 @@ textarea.ed-input {
   pointer-events: none;
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
+
 #toast.on {
   opacity: 1;
   transform: translateY(0);
@@ -1320,6 +1353,7 @@ textarea.ed-input {
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 960px) {
+
   .ed-about-grid,
   .ed-exp-header-grid,
   .ed-edu-card,
@@ -1352,19 +1386,23 @@ textarea.ed-input {
   .ed-nav-links {
     display: none;
   }
+
   .ed-burger {
     display: flex;
   }
+
   .ed-testimonials-grid,
   .gallery-grid,
   .ed-form-row,
   .ed-expertise-list {
     grid-template-columns: 1fr;
   }
+
   .ed-edu-row {
     grid-template-columns: 1fr;
     gap: 4px;
   }
+
   .ed-hero-foot {
     flex-direction: column;
     gap: 6px;
@@ -1639,12 +1677,14 @@ textarea.ed-input {
 }
 
 @media (max-width: 960px) {
+
   .ed-srv-hero-split,
   .ed-offer-head,
   .ed-work-grid,
   .ed-faq-grid {
     grid-template-columns: 1fr;
   }
+
   .ed-offer-grid,
   .ed-pkg-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1652,6 +1692,7 @@ textarea.ed-input {
 }
 
 @media (max-width: 720px) {
+
   .ed-offer-grid,
   .ed-pkg-grid {
     grid-template-columns: 1fr;
@@ -1799,14 +1840,17 @@ textarea.ed-input {
 }
 
 @media (max-width: 960px) {
+
   .ed-story-grid,
   .ed-journey-row {
     grid-template-columns: 1fr;
     gap: 12px;
   }
+
   .ed-num-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .ed-tools-grid {
     grid-template-columns: 1fr;
   }
@@ -1910,8 +1954,58 @@ textarea.ed-msg-input {
 }
 
 @media (max-width: 720px) {
+
   .ed-msg-row,
   .ed-faq-cream-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   ACCESSIBILITY, MOBILE ERGONOMICS & REDUCED MOTION (QA FIXES)
+   ========================================================================== */
+:focus-visible {
+  outline: 2px solid var(--peach);
+  outline-offset: 3px;
+}
+
+.ed-cream-card :focus-visible {
+  outline-color: var(--crimson);
+}
+
+.ed-hero {
+  min-height: 92dvh;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+  .ed-pill-btn,
+  .ed-nav-cta,
+  .ed-burger,
+  .g-tab,
+  .ed-mobile-menu a {
+    min-height: 44px;
+  }
+  .ed-burger {
+    min-width: 44px;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .rv {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

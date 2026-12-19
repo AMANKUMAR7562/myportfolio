@@ -1,7 +1,7 @@
 /* ==========================================================================
    CASE STUDY EDITORIAL OVERRIDE (nexus.html & urban-cart.html)
-   Unifies case study pages with the Oxblood (#5A1311), Crimson (#A9271F),
-   Cream (#F6F0E8), Peach (#F7D9B8) + Anton / Yellowtail / Poppins system.
+   Unifies case study pages with Oxblood (#5A1311), Crimson (#A9271F),
+   Cream (#F6F0E8), Peach (#F7D9B8) + Anton / Yellowtail / Poppins.
    ========================================================================== */
 
 :root {
@@ -11,19 +11,20 @@
   --mono: 'Poppins', sans-serif !important;
 }
 
-body.case-study-page {
+body.case-study-page,
+body.case-study-page.case-study-urbancart {
   --bg: #5A1311 !important;
   --bg-subtle: #410B09 !important;
   --bg-card: rgba(246, 240, 232, 0.06) !important;
   --bg-card-hover: rgba(246, 240, 232, 0.11) !important;
   --bg-card-solid: #410B09 !important;
   --ink: #F6F0E8 !important;
-  --ink-secondary: rgba(246, 240, 232, 0.84) !important;
-  --mut: rgba(246, 240, 232, 0.7) !important;
-  --mut-light: rgba(246, 240, 232, 0.45) !important;
-  --line: rgba(246, 240, 232, 0.15) !important;
-  --line-strong: rgba(246, 240, 232, 0.28) !important;
-  --line-crisp: rgba(246, 240, 232, 0.42) !important;
+  --ink-secondary: rgba(246, 240, 232, 0.88) !important;
+  --mut: rgba(246, 240, 232, 0.74) !important;
+  --mut-light: rgba(246, 240, 232, 0.5) !important;
+  --line: rgba(246, 240, 232, 0.16) !important;
+  --line-strong: rgba(246, 240, 232, 0.3) !important;
+  --line-crisp: rgba(246, 240, 232, 0.45) !important;
 
   --acc: #F7D9B8 !important;
   --acc-hover: #F6F0E8 !important;
@@ -32,13 +33,13 @@ body.case-study-page {
   --acc-contrast: #5A1311 !important;
 
   --badge-bg: rgba(246, 240, 232, 0.08) !important;
-  --badge-border: rgba(246, 240, 232, 0.2) !important;
+  --badge-border: rgba(246, 240, 232, 0.22) !important;
   --thumb-bg: #410B09 !important;
 
   --disp: 'Anton', Impact, sans-serif !important;
   --serif: 'Yellowtail', cursive !important;
   --body: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif !important;
-  --mono: 'Poppins', monospace !important;
+  --mono: 'Poppins', sans-serif !important;
 
   background-color: #5A1311 !important;
   background-image: linear-gradient(180deg, #A9271F 0%, #7C1914 420px, #5A1311 760px) !important;
@@ -60,7 +61,6 @@ body.case-study-page .cs-mockup-phone {
   cursor: pointer !important;
 }
 
-/* Hide legacy CAD cursor & progress bar override */
 .cur-dot,
 .cur-ring {
   display: none !important;
@@ -71,47 +71,117 @@ body.case-study-page .cs-mockup-phone {
   box-shadow: 0 0 10px rgba(247, 217, 184, 0.45) !important;
 }
 
-/* Hero Typography & Spacing */
+/* Override legacy layout.css `nav { position: fixed; top: 0; left: 0; }` */
+.ed-nav-wrap {
+  position: fixed !important;
+  top: 18px !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 120 !important;
+  display: flex !important;
+  justify-content: center !important;
+  padding: 0 20px !important;
+}
+
+.ed-nav-wrap .ed-nav {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  width: 100% !important;
+  max-width: 780px !important;
+  padding: 8px 10px 8px 22px !important;
+  margin: 0 auto !important;
+}
+
+/* ==========================================================================
+   TYPOGRAPHY: ANTON (ALL-CAPS DISPLAY, WEIGHT 400, READABLE TRACKING)
+               YELLOWTAIL (SCRIPT ACCENTS)
+               POPPINS (ALL BODY, LABELS, & CARD SUBHEADINGS)
+   ========================================================================== */
 .cs-hero {
   padding-top: 128px !important;
 }
 
 .cs-hero-title {
-  font-family: var(--disp) !important;
+  font-family: 'Anton', Impact, sans-serif !important;
   font-weight: 400 !important;
-  letter-spacing: 1px !important;
+  letter-spacing: 0.03em !important;
+  line-height: 0.96 !important;
   text-transform: uppercase !important;
   color: #FFFFFF !important;
 }
 
 .cs-hero-title em {
-  font-family: var(--serif) !important;
+  font-family: 'Yellowtail', cursive !important;
   font-style: normal !important;
-  color: var(--peach, #F7D9B8) !important;
+  color: #F7D9B8 !important;
   text-transform: none !important;
   font-weight: 400 !important;
+  letter-spacing: 0 !important;
 }
 
 .cs-stitle {
-  font-family: var(--disp) !important;
+  font-family: 'Anton', Impact, sans-serif !important;
   font-weight: 400 !important;
-  letter-spacing: 0.8px !important;
-  color: var(--cream, #F6F0E8) !important;
+  letter-spacing: 0.03em !important;
+  line-height: 1.04 !important;
+  text-transform: uppercase !important;
+  color: #F6F0E8 !important;
 }
 
 .cs-stitle em {
-  font-family: var(--serif) !important;
+  font-family: 'Yellowtail', cursive !important;
   font-style: normal !important;
-  color: var(--peach, #F7D9B8) !important;
+  color: #F7D9B8 !important;
   text-transform: none !important;
   font-weight: 400 !important;
+  letter-spacing: 0 !important;
 }
 
-/* Enforce Poppins across all body, label, pill, quote, and card text */
+.cs-next-title,
+.cs-stat-val,
+.cs-tag-num,
+.cs-lb-title {
+  font-family: 'Anton', Impact, sans-serif !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+}
+
+/* Card headings & subheadings in crisp Poppins (never squished Anton!) */
+body.case-study-page h3,
+body.case-study-page h4,
+.cs-proc-name,
+.cs-persona-name,
+.cs-panel-box h3,
+.cs-sub-h,
+.cs-loop-info h3,
+.cs-phone-caption-box h4,
+.cs-focus-card h4,
+.cs-comp-title {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+  line-height: 1.3 !important;
+  text-transform: none !important;
+  color: #F6F0E8 !important;
+}
+
+/* Uppercase card headers inside Problem / Solution panels stay Anton with clean tracking */
+.cs-panel-box h3 {
+  font-family: 'Anton', Impact, sans-serif !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  color: #FFFFFF !important;
+}
+
+/* Body, labels, pills, captions (preserve .ed-logo, .ed-script, .ed-disp) */
 body.case-study-page p,
 body.case-study-page li,
-body.case-study-page span,
-body.case-study-page a,
+body.case-study-page span:not(.ed-script):not(.ed-disp),
+body.case-study-page a:not(.ed-logo):not(.ed-disp),
 body.case-study-page button,
 body.case-study-page input,
 body.case-study-page select,
@@ -125,15 +195,12 @@ body.case-study-page textarea,
 .cs-qlink,
 .cs-suite-tab,
 .cs-loop-tab-btn,
-.cs-proc-name,
 .cs-proc-desc,
-.cs-persona-name,
 .cs-persona-role,
 .cs-stat-lbl,
 .cs-next-sub,
 .cs-next-desc,
 .cs-back-link,
-.cs-phone-caption-box h4,
 .cs-phone-caption-box p,
 .cs-closing-card h3,
 .cs-closing-card h4,
@@ -141,19 +208,20 @@ body.case-study-page textarea,
   font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif !important;
 }
 
-/* Enforce Anton (weight 400) on all display headings and big metrics */
-.cs-next-title,
-.cs-stat-val,
-.cs-lb-title,
-.cs-panel-box h3,
-.cs-sub-h {
-  font-family: 'Anton', Impact, sans-serif !important;
+.ed-logo,
+.ed-script {
+  font-family: 'Yellowtail', 'Pacifico', cursive !important;
   font-weight: 400 !important;
-  letter-spacing: 0.8px !important;
-  text-transform: uppercase !important;
 }
 
-/* Bento Metadata & Cards */
+/* ==========================================================================
+   HIGH-CONTRAST COLORS FOR PROBLEM / SOLUTION & BADGES ON OXBLOOD (#5A1311)
+   ========================================================================== */
+.cs-badge-pill,
+.cs-slabel {
+  color: #F7D9B8 !important;
+}
+
 .cs-meta-bento,
 .cs-panel-box,
 .cs-proc-card,
@@ -161,28 +229,83 @@ body.case-study-page textarea,
 .cs-persona-card,
 .cs-stat-card,
 .cs-token-card,
-.cs-arch-node {
+.cs-arch-node,
+.cs-swatch-card,
+.cs-pain-card,
+.cs-gain-card {
   background: rgba(246, 240, 232, 0.06) !important;
   border-color: rgba(246, 240, 232, 0.16) !important;
   color: #F6F0E8 !important;
 }
 
+.cs-pain-card {
+  border-top: 3px solid #FF8A7A !important;
+}
+
+.cs-gain-card {
+  border-top: 3px solid #7EE2A8 !important;
+}
+
+.cs-meta-label {
+  color: #F7D9B8 !important;
+}
+
 .cs-meta-val,
-.cs-proc-name,
-.cs-persona-name,
 .cs-stat-val {
+  color: #FFFFFF !important;
+}
+
+/* Problem Panel (Warm Coral/Peach on Oxblood — high contrast!) */
+.cs-panel-box.problem {
+  border-top: 3px solid #FF8A7A !important;
+}
+
+.cs-panel-box.problem .cs-panel-tag {
+  color: #FFB4A8 !important;
+  background: rgba(255, 180, 168, 0.14) !important;
+  border: 1px solid rgba(255, 180, 168, 0.35) !important;
+}
+
+.cs-panel-box.problem .cs-bullet-icon {
+  color: #FFB4A8 !important;
+}
+
+/* Solution Panel (Bright Mint/Cream on Oxblood — high contrast!) */
+.cs-panel-box.solution {
+  border-top: 3px solid #7EE2A8 !important;
+}
+
+.cs-panel-box.solution .cs-panel-tag {
+  color: #B8F2C8 !important;
+  background: rgba(184, 242, 200, 0.14) !important;
+  border: 1px solid rgba(184, 242, 200, 0.35) !important;
+}
+
+.cs-panel-box.solution .cs-bullet-icon {
+  color: #B8F2C8 !important;
+}
+
+.cs-impact-arrow {
+  background: #F7D9B8 !important;
+  color: #5A1311 !important;
+}
+
+.cs-loop-action-tag,
+.cs-screen-decisions {
+  background: rgba(246, 240, 232, 0.08) !important;
+  border-color: rgba(246, 240, 232, 0.2) !important;
   color: #F6F0E8 !important;
 }
 
 /* Quick Nav Sticky Pill */
 .cs-quick-nav {
-  background: rgba(58, 10, 9, 0.84) !important;
+  background: rgba(58, 10, 9, 0.88) !important;
   border: 1px solid rgba(246, 240, 232, 0.18) !important;
   box-shadow: 0 14px 36px rgba(25, 3, 2, 0.38) !important;
 }
 
 .cs-qlink {
-  color: rgba(246, 240, 232, 0.78) !important;
+  color: rgba(246, 240, 232, 0.82) !important;
   background: transparent !important;
   border-color: transparent !important;
 }
@@ -204,8 +327,8 @@ body.case-study-page textarea,
 .cs-suite-tab,
 .cs-loop-tab-btn {
   background: rgba(246, 240, 232, 0.07) !important;
-  border: 1px solid rgba(246, 240, 232, 0.16) !important;
-  color: rgba(246, 240, 232, 0.8) !important;
+  border: 1px solid rgba(246, 240, 232, 0.18) !important;
+  color: rgba(246, 240, 232, 0.85) !important;
 }
 
 .cs-suite-tab.active,
@@ -230,20 +353,22 @@ body.case-study-page textarea,
 }
 
 /* Closing Mantra & Next Project Cards */
-.cs-closing-card {
+body.case-study-page .cs-closing-card {
   background: #F6F0E8 !important;
   color: #3D0B09 !important;
   border: none !important;
   border-radius: 24px !important;
 }
 
-.cs-closing-card h3,
-.cs-closing-card p {
+body.case-study-page .cs-closing-card h3,
+body.case-study-page .cs-closing-card h4,
+body.case-study-page .cs-closing-card p,
+body.case-study-page .cs-closing-card span {
   color: #3D0B09 !important;
 }
 
-.cs-closing-card .cs-slabel,
-.cs-closing-card p[style*="var(--acc)"] {
+body.case-study-page .cs-closing-card .cs-slabel,
+body.case-study-page .cs-closing-card p[style*="var(--acc)"] {
   color: #A9271F !important;
 }
 
@@ -270,7 +395,36 @@ body.case-study-page textarea,
   border-top: 1px solid rgba(246, 240, 232, 0.16) !important;
 }
 
-/* Lightbox */
 .cs-lightbox {
   background: rgba(36, 5, 4, 0.95) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+/* Align case study container width & padding with home page .wrap (1120px) */
+.cs-wrap {
+  max-width: 1120px !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+
+/* Accessibility: 44px touch targets on mobile & reduced motion */
+@media (max-width: 768px) {
+  body.case-study-page {
+    font-size: 16px !important;
+  }
+  .cs-qlink,
+  .cs-suite-tab,
+  .cs-loop-tab-btn,
+  .cs-back-link {
+    min-height: 44px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

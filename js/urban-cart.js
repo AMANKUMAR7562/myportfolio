@@ -90,7 +90,7 @@
       title: 'Zero-Surprise Cart & Order Summary',
       desc: 'Acts as a strict verification milestone before payment. Displays itemized prices, delivery charges, discounts, and final total upfront so users know exactly what they are paying for with zero surprise fees.',
       action: '✦ 100% Price Transparency · 4-Step Checkout Flow',
-      img: 'assets/works/urbancart/Cart.png',
+      img: 'assets/works/urbancart/cart.png',
       alt: 'Urban Cart Transparent Cart Screen'
     },
     track: {
@@ -98,7 +98,7 @@
       title: 'Real-Time Order Tracking & Fulfillment',
       desc: 'Post-purchase continuity connecting order confirmation, order history, and real-time delivery tracking with seamless product reviews.',
       action: '✦ Customer Continuity · Delivery & Review Flow',
-      img: 'assets/works/urbancart/Delivered.png',
+      img: 'assets/works/urbancart/delivered.png',
       alt: 'Urban Cart Delivered Order Tracking Screen'
     }
   };

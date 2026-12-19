@@ -1,26 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Inquiries Hub — Aman Kumar Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&family=Yellowtail&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="css/variables.css" />
   <style>
     :root {
-      --bg: #07070a;
-      --bg-card: rgba(255, 255, 255, 0.03);
-      --bg-card-hover: rgba(255, 255, 255, 0.05);
-      --border: rgba(255, 255, 255, 0.08);
-      --border-accent: rgba(255, 87, 34, 0.4);
-      --accent: #ff5722;
-      --accent-glow: rgba(255, 87, 34, 0.15);
-      --cyan: #00e5ff;
-      --text: #f0f0f4;
-      --text-muted: #888899;
-      --text-dim: #444455;
+      --bg: #5A1311;
+      --bg-card: rgba(246, 240, 232, 0.06);
+      --bg-card-hover: rgba(246, 240, 232, 0.11);
+      --border: rgba(246, 240, 232, 0.16);
+      --border-accent: rgba(247, 217, 184, 0.4);
+      --accent: #A9271F;
+      --accent-glow: rgba(169, 39, 31, 0.25);
+      --cyan: #F7D9B8;
+      --text: #F6F0E8;
+      --text-muted: rgba(246, 240, 232, 0.76);
+      --text-dim: rgba(246, 240, 232, 0.5);
       --font-display: 'Anton', Impact, sans-serif;
       --font-serif: 'Yellowtail', cursive;
       --font-mono: 'Poppins', sans-serif;
@@ -40,12 +43,8 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      background-image: 
-        radial-gradient(circle at 15% 15%, rgba(255, 87, 34, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 85% 85%, rgba(0, 229, 255, 0.04) 0%, transparent 50%),
-        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+      background-image: linear-gradient(180deg, #A9271F 0%, #7C1914 260px, #5A1311 540px);
+      background-repeat: no-repeat;
     }
 
     /* Top Navigation Bar */
@@ -55,7 +54,7 @@
       align-items: center;
       justify-content: space-between;
       border-bottom: 1px solid var(--border);
-      background: rgba(7, 7, 10, 0.85);
+      background: rgba(58, 10, 9, 0.85);
       backdrop-filter: blur(16px);
       position: sticky;
       top: 0;
@@ -101,8 +100,15 @@
     }
 
     @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.3; }
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.3;
+      }
     }
 
     .header-actions {
@@ -436,7 +442,7 @@
       font-size: 12px;
       color: #fff;
       backdrop-filter: blur(12px);
-      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
       opacity: 0;
       transform: translateY(10px);
       transition: all 0.25s ease;
@@ -450,6 +456,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- Top Navigation -->
@@ -463,11 +470,15 @@
     </div>
     <div class="header-actions">
       <button id="refreshBtn" class="btn">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6M1 20v-6h6M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M23 4v6h-6M1 20v-6h6M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+        </svg>
         <span>Refresh</span>
       </button>
       <button id="exportCsvBtn" class="btn btn-primary">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+        </svg>
         <span>Export CSV</span>
       </button>
       <a href="index.html" class="btn">← Back to Portfolio</a>
@@ -476,11 +487,12 @@
 
   <!-- Container -->
   <main class="hub-container">
-    
+
     <div class="hub-hero">
       <div class="hub-hero-tag">✦ Central Command &amp; Lead Management</div>
       <h1>Direct Transmission Registry</h1>
-      <p>Every client and enterprise contact form submission made on your portfolio is synchronized here and forwarded directly to <b>akpadkill@gmail.com</b>.</p>
+      <p>Every client and enterprise contact form submission made on your portfolio is synchronized here and forwarded
+        directly to <b>akpadkill@gmail.com</b>.</p>
     </div>
 
     <!-- KPIs -->
@@ -505,7 +517,10 @@
     <!-- Search & Filters -->
     <div class="controls-bar">
       <div class="search-box">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.35-4.35" />
+        </svg>
         <input type="text" id="searchInput" placeholder="Search by name, email, or message keyword..." />
       </div>
 
@@ -592,7 +607,7 @@
               renderInquiries();
               return;
             }
-          } catch (e) {}
+          } catch (e) { }
           feedEl.innerHTML = `
             <div class="empty-state">
               <h3>Direct Node Server Not Detected</h3>
@@ -664,7 +679,7 @@
                   <span>IP: ${escapeHtml(item.ip || 'Local')}</span>
                 </div>
                 <div class="card-actions">
-                  <a href="${mailtoUrl}" class="btn btn-primary" target="_blank" rel="noopener">
+                  <a href="${mailtoUrl}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                     <span>Reply via Gmail</span>
                   </a>
@@ -734,4 +749,5 @@
     })();
   </script>
 </body>
+
 </html>
